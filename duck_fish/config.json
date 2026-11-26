@@ -1,0 +1,42 @@
+{
+  "study_id": "duck_fish_B72_delta20",
+  "B": 72,
+  "L": 1024,
+  "observation_side": 1096,
+  "delta": 20,
+  "alpha": 0.05,
+  "N": 80,
+  "candidate_separation": 82.0,
+  "M_L": 196,
+  "calibration_seed": 2026112325,
+  "snr_values": [
+    0.01,
+    0.015,
+    0.02,
+    0.05,
+    0.075,
+    0.1,
+    0.2
+  ],
+  "replicates": 500,
+  "dimensions": [
+    7,
+    19,
+    31,
+    123
+  ],
+  "selected_dimension": 7,
+  "ambient_dimension": 123,
+  "noise_model": "exp_radial",
+  "scenarios": [
+    "variable"
+  ],
+  "placement_low": 36,
+  "placement_high": 988,
+  "placement_max_sweeps": 200000,
+  "amplitude_distribution": "direct_uniform",
+  "amplitude_uniform_bounds": [
+    0.8,
+    1.2
+  ]
+}

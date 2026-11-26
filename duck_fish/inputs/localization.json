@@ -1,0 +1,326 @@
+{
+  "B": 72,
+  "delta": 20,
+  "separation": 102.0,
+  "method": "Sampled envelope and quadrant packing bound.",
+  "template_lift": "Bilinear rotation of the original 64x64 template about its intensity centroid.",
+  "radial_functions": "Bessel functions evaluated analytically.",
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "dimension": 7,
+      "U": 0.9133514804989251,
+      "bounds_by_cardinality": {
+        "k1": 0.9133514804989251,
+        "k2": 0.5079578361303698,
+        "k3": 0.1977746670141788,
+        "k4": 5.3326083691478774e-12,
+        "U": 0.9133514804989251
+      },
+      "stability_change": 0.0005678500775740669,
+      "stability_tolerance": 0.005,
+      "numerical_pass": true,
+      "margin": 0.08664851950107488
+    },
+    {
+      "candidate_index": 1,
+      "dimension": 19,
+      "U": 0.9159597317740485,
+      "bounds_by_cardinality": {
+        "k1": 0.9159597317740485,
+        "k2": 0.6013953940947179,
+        "k3": 0.2890697738140714,
+        "k4": 8.55361466071134e-12,
+        "U": 0.9159597317740485
+      },
+      "stability_change": 0.000730727092854877,
+      "stability_tolerance": 0.005,
+      "numerical_pass": true,
+      "margin": 0.08404026822595145
+    },
+    {
+      "candidate_index": 2,
+      "dimension": 31,
+      "U": 0.9397133700606032,
+      "bounds_by_cardinality": {
+        "k1": 0.9397133700606032,
+        "k2": 0.66677974299738,
+        "k3": 0.3279706643476617,
+        "k4": 1.1023581060394612e-11,
+        "U": 0.9397133700606032
+      },
+      "stability_change": 0.000558448985235438,
+      "stability_tolerance": 0.005,
+      "numerical_pass": true,
+      "margin": 0.06028662993939682
+    },
+    {
+      "candidate_index": 3,
+      "dimension": 45,
+      "U": 1.0160161268491075,
+      "bounds_by_cardinality": {
+        "k1": 1.0160161268491075,
+        "k2": 0.8429345822210699,
+        "k3": 0.3959035318270176,
+        "k4": 1.2932407009123927e-11,
+        "U": 1.0160161268491075
+      },
+      "stability_change": 0.0006870593845317852,
+      "stability_tolerance": 0.0016016126849107471,
+      "numerical_pass": false,
+      "margin": -0.01601612684910747
+    },
+    {
+      "candidate_index": 4,
+      "dimension": 55,
+      "U": 1.017412703750647,
+      "bounds_by_cardinality": {
+        "k1": 1.017412703750647,
+        "k2": 0.8263915703134314,
+        "k3": 0.4132264225102851,
+        "k4": 1.4174964463670975e-11,
+        "U": 1.017412703750647
+      },
+      "stability_change": 0.0008859872887121978,
+      "stability_tolerance": 0.0017412703750647074,
+      "numerical_pass": false,
+      "margin": -0.017412703750647074
+    },
+    {
+      "candidate_index": 5,
+      "dimension": 63,
+      "U": 1.00796135000595,
+      "bounds_by_cardinality": {
+        "k1": 1.00796135000595,
+        "k2": 0.8242598239223251,
+        "k3": 0.42414258068709404,
+        "k4": 1.5069988268039747e-11,
+        "U": 1.00796135000595
+      },
+      "stability_change": 0.0006661926516788874,
+      "stability_tolerance": 0.0007961350005950108,
+      "numerical_pass": false,
+      "margin": -0.007961350005950107
+    },
+    {
+      "candidate_index": 6,
+      "dimension": 71,
+      "U": 1.0013012328560176,
+      "bounds_by_cardinality": {
+        "k1": 1.0013012328560176,
+        "k2": 0.8276411644230222,
+        "k3": 0.4310634422505348,
+        "k4": 1.6116116920352374e-11,
+        "U": 1.0013012328560176
+      },
+      "stability_change": 0.0006598383866124324,
+      "stability_tolerance": 0.00013012328560175758,
+      "numerical_pass": false,
+      "margin": -0.0013012328560175757
+    },
+    {
+      "candidate_index": 7,
+      "dimension": 81,
+      "U": 0.9997519960206892,
+      "bounds_by_cardinality": {
+        "k1": 0.9997519960206892,
+        "k2": 0.827165050396188,
+        "k3": 0.45075535975357484,
+        "k4": 1.7232391196545903e-11,
+        "U": 0.9997519960206892
+      },
+      "stability_change": 0.0006850769488874753,
+      "stability_tolerance": 2.4800397931079577e-05,
+      "numerical_pass": false,
+      "margin": 0.00024800397931079576
+    },
+    {
+      "candidate_index": 8,
+      "dimension": 87,
+      "U": 1.0001781849587288,
+      "bounds_by_cardinality": {
+        "k1": 1.0001781849587288,
+        "k2": 0.8261727844387917,
+        "k3": 0.45291093804997523,
+        "k4": 1.803527696901646e-11,
+        "U": 1.0001781849587288
+      },
+      "stability_change": 0.0006425180790559648,
+      "stability_tolerance": 1.7818495872878872e-05,
+      "numerical_pass": false,
+      "margin": -0.0001781849587287887
+    },
+    {
+      "candidate_index": 9,
+      "dimension": 95,
+      "U": 1.0022047077847132,
+      "bounds_by_cardinality": {
+        "k1": 1.0022047077847132,
+        "k2": 0.8298265983708724,
+        "k3": 0.45846211876014376,
+        "k4": 1.9142862699171113e-11,
+        "U": 1.0022047077847132
+      },
+      "stability_change": 0.000565030736850991,
+      "stability_tolerance": 0.00022047077847131558,
+      "numerical_pass": false,
+      "margin": -0.0022047077847131558
+    },
+    {
+      "candidate_index": 10,
+      "dimension": 101,
+      "U": 1.0020759314410865,
+      "bounds_by_cardinality": {
+        "k1": 1.0020759314410865,
+        "k2": 0.8297181004978652,
+        "k3": 0.4591060812372102,
+        "k4": 1.9973092349627662e-11,
+        "U": 1.0020759314410865
+      },
+      "stability_change": 0.0005686347095906763,
+      "stability_tolerance": 0.00020759314410865315,
+      "numerical_pass": false,
+      "margin": -0.0020759314410865315
+    },
+    {
+      "candidate_index": 11,
+      "dimension": 105,
+      "U": 1.0018204336055931,
+      "bounds_by_cardinality": {
+        "k1": 1.0018204336055931,
+        "k2": 0.829970559038512,
+        "k3": 0.4589863057084653,
+        "k4": 2.052261473355222e-11,
+        "U": 1.0018204336055931
+      },
+      "stability_change": 0.0005074125611907454,
+      "stability_tolerance": 0.00018204336055931415,
+      "numerical_pass": false,
+      "margin": -0.0018204336055931414
+    },
+    {
+      "candidate_index": 12,
+      "dimension": 109,
+      "U": 1.0015304902843787,
+      "bounds_by_cardinality": {
+        "k1": 1.0015304902843787,
+        "k2": 0.8294716957206048,
+        "k3": 0.4600194029118913,
+        "k4": 2.1212521727676816e-11,
+        "U": 1.0015304902843787
+      },
+      "stability_change": 0.0006803891641061766,
+      "stability_tolerance": 0.0001530490284378683,
+      "numerical_pass": false,
+      "margin": -0.0015304902843786827
+    },
+    {
+      "candidate_index": 13,
+      "dimension": 113,
+      "U": 1.001687327715616,
+      "bounds_by_cardinality": {
+        "k1": 1.001687327715616,
+        "k2": 0.8294325965319955,
+        "k3": 0.46015565068061226,
+        "k4": 2.1674402675631605e-11,
+        "U": 1.001687327715616
+      },
+      "stability_change": 0.0005619346902475675,
+      "stability_tolerance": 0.00016873277156159716,
+      "numerical_pass": false,
+      "margin": -0.0016873277156159716
+    },
+    {
+      "candidate_index": 14,
+      "dimension": 115,
+      "U": 1.0019063941969553,
+      "bounds_by_cardinality": {
+        "k1": 1.0019063941969553,
+        "k2": 0.8296934306363251,
+        "k3": 0.46104130586493586,
+        "k4": 2.1972128244232317e-11,
+        "U": 1.0019063941969553
+      },
+      "stability_change": 0.0007177496482683177,
+      "stability_tolerance": 0.00019063941969552634,
+      "numerical_pass": false,
+      "margin": -0.0019063941969552634
+    },
+    {
+      "candidate_index": 15,
+      "dimension": 119,
+      "U": 1.0018807820790177,
+      "bounds_by_cardinality": {
+        "k1": 1.0018807820790177,
+        "k2": 0.8288983499204476,
+        "k3": 0.4616862729087619,
+        "k4": 2.255193326934164e-11,
+        "U": 1.0018807820790177
+      },
+      "stability_change": 0.0005526701227955566,
+      "stability_tolerance": 0.0001880782079017651,
+      "numerical_pass": false,
+      "margin": -0.001880782079017651
+    },
+    {
+      "candidate_index": 16,
+      "dimension": 121,
+      "U": 1.0018272127175512,
+      "bounds_by_cardinality": {
+        "k1": 1.0018272127175512,
+        "k2": 0.8291780360556678,
+        "k3": 0.46283912075143074,
+        "k4": 2.2912186115774893e-11,
+        "U": 1.0018272127175512
+      },
+      "stability_change": 0.0005183386348359964,
+      "stability_tolerance": 0.0001827212717551152,
+      "numerical_pass": false,
+      "margin": -0.0018272127175511521
+    },
+    {
+      "candidate_index": 17,
+      "dimension": 123,
+      "U": 1.0019400367428275,
+      "bounds_by_cardinality": {
+        "k1": 1.0019400367428275,
+        "k2": 0.8296948988713171,
+        "k3": 0.46397179675282113,
+        "k4": 2.3230855216721617e-11,
+        "U": 1.0019400367428275
+      },
+      "stability_change": 0.0004976130469835638,
+      "stability_tolerance": 0.00019400367428275002,
+      "numerical_pass": false,
+      "margin": -0.0019400367428275
+    }
+  ],
+  "eligible_indices": [
+    0,
+    1,
+    2
+  ],
+  "settings": {
+    "integration_h": [
+      0.5,
+      0.25
+    ],
+    "radial_steps": [
+      0.25,
+      0.5
+    ],
+    "direction_counts": [
+      256,
+      128
+    ],
+    "coordinate_cell_widths": [
+      0.25,
+      0.5
+    ]
+  },
+  "eligible_dimensions": [
+    7,
+    19,
+    31
+  ]
+}

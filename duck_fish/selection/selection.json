@@ -1,0 +1,23 @@
+{
+  "selected_dimension": 7,
+  "eligible_dimensions": [
+    7,
+    19,
+    31
+  ],
+  "evaluation_dimensions": [
+    7,
+    19,
+    31,
+    123
+  ],
+  "parent_dimension": 123,
+  "parent_passes_localization": false,
+  "selection_samples": 5000,
+  "selection_seed": 2026112323,
+  "comparison_points": 83,
+  "eta_peak": 25.44389821705585,
+  "minimum_projection_energy": 0.6284789873939959,
+  "pSNR": 0.024700577797969123,
+  "selection_bank_sha256": "92684a9f76fd01b88452efe736df9e12a4f76e8934c6b34fadc8ff132cf4548a"
+}

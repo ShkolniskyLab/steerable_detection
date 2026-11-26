@@ -1,0 +1,27 @@
+{
+  "B": 72,
+  "radius": 36,
+  "minimum_retained_squared_norm": 0.9,
+  "coarse_rotation_count": 36,
+  "dense_rotation_count": 2880,
+  "construction": "Dirichlet Fourier-Bessel disk harmonics with increasing common Bessel-zero cutoff",
+  "cutoff_order": "Increasing positive Bessel zero; complete cosine/sine pair for every positive angular frequency; no mode pruning",
+  "maximum_bessel_zero": 113.09733552923255,
+  "maximum_angular_frequency_to_enumerate": 113,
+  "radial_zeros_per_angular_frequency_to_enumerate": 36,
+  "candidate_ordering": "maximin, entire angular blocks",
+  "pixel_projection": "Orthonormalized sampled Fourier-Bessel span on the original B72 grid",
+  "template_rendering": "Same original 64x64 arrays, intensity-centroid rotation origin, one bilinear pullback and unit L2 restoration",
+  "localization_deltas": [
+    20
+  ],
+  "localization_integration_steps": [
+    0.5,
+    0.25
+  ],
+  "localization_radial_step": 0.25,
+  "localization_direction_count": 256,
+  "reference": "Zhao and Singer (2013), Fourier-Bessel rotational invariant eigenimages",
+  "reference_url": "https://web.math.princeton.edu/~amits/publications/josaa-30-5-871.pdf",
+  "cutoff_note": "The Nyquist cap is pi times radius for unit pixel spacing; the 90% target may stop well below it."
+}

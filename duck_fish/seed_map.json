@@ -1,0 +1,4012 @@
+{
+  "root_entropy": 20261125131807,
+  "role_order": [
+    "position_seed",
+    "label_seed",
+    "angle_seed",
+    "amplitude_seed",
+    "noise_seed"
+  ],
+  "replicates": [
+    {
+      "replicate": 0,
+      "position_seed": 3079641451829732725,
+      "label_seed": 54095739974324094,
+      "angle_seed": 15309286951500558373,
+      "amplitude_seed": 3231241303314029316,
+      "noise_seed": 840141645345591347
+    },
+    {
+      "replicate": 1,
+      "position_seed": 4077166647305330979,
+      "label_seed": 15944977477468494044,
+      "angle_seed": 6402162336293178857,
+      "amplitude_seed": 17442940388214151800,
+      "noise_seed": 4748229463582275879
+    },
+    {
+      "replicate": 2,
+      "position_seed": 10219742967202598544,
+      "label_seed": 5036005239366799316,
+      "angle_seed": 2478659147007603060,
+      "amplitude_seed": 5861854295736851005,
+      "noise_seed": 13632596881403444902
+    },
+    {
+      "replicate": 3,
+      "position_seed": 7781137223472976015,
+      "label_seed": 14601625958344773931,
+      "angle_seed": 6082674241244462060,
+      "amplitude_seed": 1196200183807588507,
+      "noise_seed": 8826154445221964293
+    },
+    {
+      "replicate": 4,
+      "position_seed": 7452067678653040871,
+      "label_seed": 8372783591794918874,
+      "angle_seed": 17585583034315384657,
+      "amplitude_seed": 12435063652202865993,
+      "noise_seed": 10001730151863980986
+    },
+    {
+      "replicate": 5,
+      "position_seed": 17661611743440286591,
+      "label_seed": 6169504611029485613,
+      "angle_seed": 9932738874015583861,
+      "amplitude_seed": 39794420568841653,
+      "noise_seed": 6286686474142204899
+    },
+    {
+      "replicate": 6,
+      "position_seed": 7300051797623519447,
+      "label_seed": 11507252313191541890,
+      "angle_seed": 14426120831952718138,
+      "amplitude_seed": 3856992950700312990,
+      "noise_seed": 769795779909533580
+    },
+    {
+      "replicate": 7,
+      "position_seed": 14112570776245648068,
+      "label_seed": 6115299421578554179,
+      "angle_seed": 3280718776974616521,
+      "amplitude_seed": 15139543911359020775,
+      "noise_seed": 2736738637329314120
+    },
+    {
+      "replicate": 8,
+      "position_seed": 8205615966956184280,
+      "label_seed": 70970264790259415,
+      "angle_seed": 5837950523740757395,
+      "amplitude_seed": 9459213294462356544,
+      "noise_seed": 10828024042152123324
+    },
+    {
+      "replicate": 9,
+      "position_seed": 11720962227948156232,
+      "label_seed": 5561069751414678837,
+      "angle_seed": 486237838399814319,
+      "amplitude_seed": 18078328806381740200,
+      "noise_seed": 17413287903514371745
+    },
+    {
+      "replicate": 10,
+      "position_seed": 8143120300012785491,
+      "label_seed": 15489416367014705838,
+      "angle_seed": 10563785165838716091,
+      "amplitude_seed": 7846324769571194310,
+      "noise_seed": 11178123988070062384
+    },
+    {
+      "replicate": 11,
+      "position_seed": 15951033528592089109,
+      "label_seed": 14235023625963973200,
+      "angle_seed": 16297330389617078136,
+      "amplitude_seed": 14620541834102404369,
+      "noise_seed": 9720031533426672213
+    },
+    {
+      "replicate": 12,
+      "position_seed": 8687204284538707879,
+      "label_seed": 14880615132813265332,
+      "angle_seed": 3227748740988492041,
+      "amplitude_seed": 8972580901030444144,
+      "noise_seed": 5784160289334766680
+    },
+    {
+      "replicate": 13,
+      "position_seed": 4539805468596347836,
+      "label_seed": 3064955933332781695,
+      "angle_seed": 1659521930229332740,
+      "amplitude_seed": 11911102682056959268,
+      "noise_seed": 7976777459663327773
+    },
+    {
+      "replicate": 14,
+      "position_seed": 6747006127415450742,
+      "label_seed": 16044828746968624565,
+      "angle_seed": 17646679908770566922,
+      "amplitude_seed": 7275537363980177641,
+      "noise_seed": 14706231346465791298
+    },
+    {
+      "replicate": 15,
+      "position_seed": 12831542157872486426,
+      "label_seed": 5665941535108250434,
+      "angle_seed": 2043880975926586285,
+      "amplitude_seed": 3988966779062859976,
+      "noise_seed": 12399117874853016376
+    },
+    {
+      "replicate": 16,
+      "position_seed": 18019116248016322850,
+      "label_seed": 13908751503162129823,
+      "angle_seed": 8312212599881343766,
+      "amplitude_seed": 1765098318693358916,
+      "noise_seed": 10368504749924434512
+    },
+    {
+      "replicate": 17,
+      "position_seed": 9493656674293143452,
+      "label_seed": 17834652390886648926,
+      "angle_seed": 11721897070721097118,
+      "amplitude_seed": 9062464057086803343,
+      "noise_seed": 11150092834521175374
+    },
+    {
+      "replicate": 18,
+      "position_seed": 2957976866065739229,
+      "label_seed": 10722079684845975481,
+      "angle_seed": 12465357789590898693,
+      "amplitude_seed": 9905098595996433434,
+      "noise_seed": 4127334250080850494
+    },
+    {
+      "replicate": 19,
+      "position_seed": 11047022119992147761,
+      "label_seed": 10647989851555648312,
+      "angle_seed": 2466369127519569676,
+      "amplitude_seed": 7072391766979446693,
+      "noise_seed": 14371457042906529519
+    },
+    {
+      "replicate": 20,
+      "position_seed": 7010819161224083966,
+      "label_seed": 12433722042250554678,
+      "angle_seed": 15485475029364530748,
+      "amplitude_seed": 5066749269804460189,
+      "noise_seed": 11847139895508770212
+    },
+    {
+      "replicate": 21,
+      "position_seed": 9658331322053159310,
+      "label_seed": 5740524660146024934,
+      "angle_seed": 2929284701674278804,
+      "amplitude_seed": 1537185244542342355,
+      "noise_seed": 208884949680281858
+    },
+    {
+      "replicate": 22,
+      "position_seed": 5133244770635019219,
+      "label_seed": 8454254421953461914,
+      "angle_seed": 2863242053185315656,
+      "amplitude_seed": 10721781404758410510,
+      "noise_seed": 14891658643130491089
+    },
+    {
+      "replicate": 23,
+      "position_seed": 6735986868939388729,
+      "label_seed": 18072412944345130952,
+      "angle_seed": 6116513333154041991,
+      "amplitude_seed": 16317901316849321010,
+      "noise_seed": 12201319181057487216
+    },
+    {
+      "replicate": 24,
+      "position_seed": 8547451110392447196,
+      "label_seed": 13162335097675794444,
+      "angle_seed": 2924051015780686534,
+      "amplitude_seed": 12122738487627777769,
+      "noise_seed": 8458977972300647693
+    },
+    {
+      "replicate": 25,
+      "position_seed": 4690364342829443926,
+      "label_seed": 8842948740131380705,
+      "angle_seed": 8338125739300896962,
+      "amplitude_seed": 11052894582857705759,
+      "noise_seed": 7651900499809424342
+    },
+    {
+      "replicate": 26,
+      "position_seed": 12561874034329276477,
+      "label_seed": 13272674220242459524,
+      "angle_seed": 8361429722069578159,
+      "amplitude_seed": 7986797879871638898,
+      "noise_seed": 6820193225616951474
+    },
+    {
+      "replicate": 27,
+      "position_seed": 15782228663848703707,
+      "label_seed": 1353502252875248416,
+      "angle_seed": 9547343588185662436,
+      "amplitude_seed": 10515432841062212077,
+      "noise_seed": 13825934187623068612
+    },
+    {
+      "replicate": 28,
+      "position_seed": 849124220267643743,
+      "label_seed": 17361773856938923297,
+      "angle_seed": 15157848209198078525,
+      "amplitude_seed": 18199951846963119281,
+      "noise_seed": 11469476471635113191
+    },
+    {
+      "replicate": 29,
+      "position_seed": 16125713923203881343,
+      "label_seed": 3163267307957497614,
+      "angle_seed": 17596346842825720482,
+      "amplitude_seed": 4956304469895548952,
+      "noise_seed": 14521403179082492125
+    },
+    {
+      "replicate": 30,
+      "position_seed": 5052914285463999523,
+      "label_seed": 3901530665920016469,
+      "angle_seed": 5184021688423566012,
+      "amplitude_seed": 6788871019636852143,
+      "noise_seed": 17882055135634642215
+    },
+    {
+      "replicate": 31,
+      "position_seed": 107382228986886619,
+      "label_seed": 2084516981642734199,
+      "angle_seed": 14036791869266452778,
+      "amplitude_seed": 12125054077165190671,
+      "noise_seed": 3647327500464555355
+    },
+    {
+      "replicate": 32,
+      "position_seed": 17268492121586443270,
+      "label_seed": 10560807567263005869,
+      "angle_seed": 8039577811789154303,
+      "amplitude_seed": 10824621344380944706,
+      "noise_seed": 1208273381416161169
+    },
+    {
+      "replicate": 33,
+      "position_seed": 10541888333841784392,
+      "label_seed": 12067185928718690220,
+      "angle_seed": 10208024699881615383,
+      "amplitude_seed": 6556668084471839078,
+      "noise_seed": 11395782039637038343
+    },
+    {
+      "replicate": 34,
+      "position_seed": 12304231099797621718,
+      "label_seed": 2058942878107758234,
+      "angle_seed": 17250975053075650706,
+      "amplitude_seed": 12113987830427062958,
+      "noise_seed": 9537160465132376750
+    },
+    {
+      "replicate": 35,
+      "position_seed": 10831987022799680314,
+      "label_seed": 13202126592454988885,
+      "angle_seed": 12694568101030000689,
+      "amplitude_seed": 1574255655017283517,
+      "noise_seed": 6490197157016124838
+    },
+    {
+      "replicate": 36,
+      "position_seed": 2720677227569530356,
+      "label_seed": 588090404680039180,
+      "angle_seed": 10787144098982605826,
+      "amplitude_seed": 7331928434908246545,
+      "noise_seed": 4725385349556677519
+    },
+    {
+      "replicate": 37,
+      "position_seed": 8187587081256209315,
+      "label_seed": 11116609571182969426,
+      "angle_seed": 11534841889657808415,
+      "amplitude_seed": 4357901482505594719,
+      "noise_seed": 4621101994174165279
+    },
+    {
+      "replicate": 38,
+      "position_seed": 11787600803879071338,
+      "label_seed": 15495346156971871795,
+      "angle_seed": 13410588591841348191,
+      "amplitude_seed": 7888951107875354651,
+      "noise_seed": 14940580939933219553
+    },
+    {
+      "replicate": 39,
+      "position_seed": 18175482663594948963,
+      "label_seed": 3220030516575425408,
+      "angle_seed": 8234525629319408736,
+      "amplitude_seed": 5324286785912685459,
+      "noise_seed": 11817247269638924999
+    },
+    {
+      "replicate": 40,
+      "position_seed": 15936889643040566896,
+      "label_seed": 3916424223262272618,
+      "angle_seed": 12901147419956626995,
+      "amplitude_seed": 10968076371667051202,
+      "noise_seed": 14344805513092848214
+    },
+    {
+      "replicate": 41,
+      "position_seed": 2773042071124069742,
+      "label_seed": 1912420202688910973,
+      "angle_seed": 14887001645307757284,
+      "amplitude_seed": 3910849559819581086,
+      "noise_seed": 12538615389433321369
+    },
+    {
+      "replicate": 42,
+      "position_seed": 3130123055221157903,
+      "label_seed": 11563008906330382022,
+      "angle_seed": 7445627024275484896,
+      "amplitude_seed": 17367525417455008823,
+      "noise_seed": 7386055420489215896
+    },
+    {
+      "replicate": 43,
+      "position_seed": 6572942160073423124,
+      "label_seed": 9235228273872977183,
+      "angle_seed": 308708776045122113,
+      "amplitude_seed": 12590406121924130523,
+      "noise_seed": 13735970537684988647
+    },
+    {
+      "replicate": 44,
+      "position_seed": 8730421457960934922,
+      "label_seed": 10599847819598454103,
+      "angle_seed": 15167404512282695772,
+      "amplitude_seed": 10145575553337513284,
+      "noise_seed": 17533102726411699179
+    },
+    {
+      "replicate": 45,
+      "position_seed": 1692760735361917649,
+      "label_seed": 16154349508871606814,
+      "angle_seed": 15616315258357385194,
+      "amplitude_seed": 3422952222799138880,
+      "noise_seed": 8050371742874290829
+    },
+    {
+      "replicate": 46,
+      "position_seed": 10251099276231058822,
+      "label_seed": 1553797274571444037,
+      "angle_seed": 5000923460086027287,
+      "amplitude_seed": 4283291203461779484,
+      "noise_seed": 4634226595779633866
+    },
+    {
+      "replicate": 47,
+      "position_seed": 5724417933905709101,
+      "label_seed": 14880084820531442457,
+      "angle_seed": 14219420011775327115,
+      "amplitude_seed": 2130968271652493053,
+      "noise_seed": 8121693508666359084
+    },
+    {
+      "replicate": 48,
+      "position_seed": 9115153742235058813,
+      "label_seed": 10647460268276308804,
+      "angle_seed": 16657363996389040824,
+      "amplitude_seed": 1549081650193593072,
+      "noise_seed": 13787049249307647674
+    },
+    {
+      "replicate": 49,
+      "position_seed": 15716120506247624500,
+      "label_seed": 15016466505503943296,
+      "angle_seed": 13978548460698225222,
+      "amplitude_seed": 3721400009801042278,
+      "noise_seed": 17592075684264900011
+    },
+    {
+      "replicate": 50,
+      "position_seed": 8919989236824107444,
+      "label_seed": 12551369852522985082,
+      "angle_seed": 12130443033329712560,
+      "amplitude_seed": 15694565893959545108,
+      "noise_seed": 5890878467848724052
+    },
+    {
+      "replicate": 51,
+      "position_seed": 5867907596144193933,
+      "label_seed": 9639173656479802310,
+      "angle_seed": 16895313159357493143,
+      "amplitude_seed": 10383674714467821650,
+      "noise_seed": 13542532850663489691
+    },
+    {
+      "replicate": 52,
+      "position_seed": 10934507401256467432,
+      "label_seed": 6310351824309848780,
+      "angle_seed": 13628270471727226759,
+      "amplitude_seed": 11904240355508011723,
+      "noise_seed": 10172311443062431420
+    },
+    {
+      "replicate": 53,
+      "position_seed": 15516381221270522268,
+      "label_seed": 3173546835862273467,
+      "angle_seed": 15405812330182601481,
+      "amplitude_seed": 15194228959010872666,
+      "noise_seed": 13301417315290293199
+    },
+    {
+      "replicate": 54,
+      "position_seed": 5036922713677888664,
+      "label_seed": 14716981224295162279,
+      "angle_seed": 16948217738645820739,
+      "amplitude_seed": 2759426153326125638,
+      "noise_seed": 128307030406010655
+    },
+    {
+      "replicate": 55,
+      "position_seed": 10032393134990785518,
+      "label_seed": 4058695564887197566,
+      "angle_seed": 7865693087148381355,
+      "amplitude_seed": 2014633169989509488,
+      "noise_seed": 12044651641630685258
+    },
+    {
+      "replicate": 56,
+      "position_seed": 3598926021981545268,
+      "label_seed": 7763484829630437681,
+      "angle_seed": 14681098593353469829,
+      "amplitude_seed": 17321052224194658164,
+      "noise_seed": 5630215046177558460
+    },
+    {
+      "replicate": 57,
+      "position_seed": 13946591359077463604,
+      "label_seed": 809503693583193594,
+      "angle_seed": 17100193485575750794,
+      "amplitude_seed": 15972410609389586833,
+      "noise_seed": 7712380334963343846
+    },
+    {
+      "replicate": 58,
+      "position_seed": 12632653586991549168,
+      "label_seed": 11093114239537106075,
+      "angle_seed": 10068933246298713934,
+      "amplitude_seed": 4450810581682909566,
+      "noise_seed": 17566415388746354743
+    },
+    {
+      "replicate": 59,
+      "position_seed": 4220752618850321686,
+      "label_seed": 845908875810898881,
+      "angle_seed": 5021958436185912454,
+      "amplitude_seed": 10562452746874961691,
+      "noise_seed": 9632464059474145772
+    },
+    {
+      "replicate": 60,
+      "position_seed": 16789423256001676303,
+      "label_seed": 14423078674920484561,
+      "angle_seed": 15795395688207333868,
+      "amplitude_seed": 679049536932527485,
+      "noise_seed": 5560338988701411462
+    },
+    {
+      "replicate": 61,
+      "position_seed": 17490912154141277073,
+      "label_seed": 9163047590801146359,
+      "angle_seed": 1278500976823797929,
+      "amplitude_seed": 13621098937203762199,
+      "noise_seed": 10166669218438865467
+    },
+    {
+      "replicate": 62,
+      "position_seed": 13201436875412740697,
+      "label_seed": 15085366803937941739,
+      "angle_seed": 12620005033616409125,
+      "amplitude_seed": 1732855945862785456,
+      "noise_seed": 17381120519681955461
+    },
+    {
+      "replicate": 63,
+      "position_seed": 15457092000259348347,
+      "label_seed": 16457459891595907521,
+      "angle_seed": 2618583663197054053,
+      "amplitude_seed": 3629853899137782092,
+      "noise_seed": 11095484776908135630
+    },
+    {
+      "replicate": 64,
+      "position_seed": 2040598147024923006,
+      "label_seed": 2856322510322238396,
+      "angle_seed": 3288981974552223261,
+      "amplitude_seed": 7283700358658645955,
+      "noise_seed": 2754314547209992523
+    },
+    {
+      "replicate": 65,
+      "position_seed": 7341945899894204563,
+      "label_seed": 11813909979685674738,
+      "angle_seed": 15760778576874912691,
+      "amplitude_seed": 9390047803083790350,
+      "noise_seed": 14997007145028324428
+    },
+    {
+      "replicate": 66,
+      "position_seed": 83189409385326808,
+      "label_seed": 1547557082383294677,
+      "angle_seed": 4619285575390936610,
+      "amplitude_seed": 4764581016094905334,
+      "noise_seed": 10989238756991899654
+    },
+    {
+      "replicate": 67,
+      "position_seed": 2462491756750791,
+      "label_seed": 2283073489598211949,
+      "angle_seed": 8123565466004718435,
+      "amplitude_seed": 6177705978851244821,
+      "noise_seed": 16382925911241763567
+    },
+    {
+      "replicate": 68,
+      "position_seed": 14905777696047176169,
+      "label_seed": 5639117210327127737,
+      "angle_seed": 3657909891692646177,
+      "amplitude_seed": 7850041114941532907,
+      "noise_seed": 17976454353670699549
+    },
+    {
+      "replicate": 69,
+      "position_seed": 13218893964520713981,
+      "label_seed": 1797750581835002409,
+      "angle_seed": 3501550950365100686,
+      "amplitude_seed": 17149821995892501014,
+      "noise_seed": 14892493850032707914
+    },
+    {
+      "replicate": 70,
+      "position_seed": 2587377308505775365,
+      "label_seed": 13769717182202287426,
+      "angle_seed": 6967358647601486446,
+      "amplitude_seed": 9832989140799463635,
+      "noise_seed": 11028751102757069230
+    },
+    {
+      "replicate": 71,
+      "position_seed": 723928422326318759,
+      "label_seed": 13965990584178390051,
+      "angle_seed": 15379486764767730166,
+      "amplitude_seed": 12670024898985994502,
+      "noise_seed": 7645267455200652639
+    },
+    {
+      "replicate": 72,
+      "position_seed": 408993512041864440,
+      "label_seed": 1922685242602959830,
+      "angle_seed": 5000527030574420556,
+      "amplitude_seed": 5124324500147806447,
+      "noise_seed": 4661367756622613659
+    },
+    {
+      "replicate": 73,
+      "position_seed": 17285677466669582634,
+      "label_seed": 7828260768478500397,
+      "angle_seed": 2583974580146719753,
+      "amplitude_seed": 7230680007958362540,
+      "noise_seed": 2512675508449286534
+    },
+    {
+      "replicate": 74,
+      "position_seed": 17056457221262534689,
+      "label_seed": 3306966904189392102,
+      "angle_seed": 7125414034766203793,
+      "amplitude_seed": 1699342171759303421,
+      "noise_seed": 10669795523557179904
+    },
+    {
+      "replicate": 75,
+      "position_seed": 10345804511852309173,
+      "label_seed": 284035087760625872,
+      "angle_seed": 9954525943758298858,
+      "amplitude_seed": 2044504300866561320,
+      "noise_seed": 4135467964613769896
+    },
+    {
+      "replicate": 76,
+      "position_seed": 8632420419546464692,
+      "label_seed": 46306731481447378,
+      "angle_seed": 16034446979030284377,
+      "amplitude_seed": 9872419704143538185,
+      "noise_seed": 3087956728125634530
+    },
+    {
+      "replicate": 77,
+      "position_seed": 8471975657412553532,
+      "label_seed": 11522171300881066405,
+      "angle_seed": 14457689365473194855,
+      "amplitude_seed": 12192846170565670518,
+      "noise_seed": 15614960039111235308
+    },
+    {
+      "replicate": 78,
+      "position_seed": 9743727559080845414,
+      "label_seed": 12749685422947907359,
+      "angle_seed": 2155732684148822242,
+      "amplitude_seed": 2675854890927334368,
+      "noise_seed": 9785882382106315999
+    },
+    {
+      "replicate": 79,
+      "position_seed": 2376151829515376022,
+      "label_seed": 10921916034721965682,
+      "angle_seed": 15279793362463946219,
+      "amplitude_seed": 6644248716158441628,
+      "noise_seed": 17034571972716386916
+    },
+    {
+      "replicate": 80,
+      "position_seed": 4888078182354334052,
+      "label_seed": 6583452252590174982,
+      "angle_seed": 10144750646546706702,
+      "amplitude_seed": 17796221574427986650,
+      "noise_seed": 2672153853122463331
+    },
+    {
+      "replicate": 81,
+      "position_seed": 14738149050921806973,
+      "label_seed": 508156468122507506,
+      "angle_seed": 16386393469034044252,
+      "amplitude_seed": 13259782140902658461,
+      "noise_seed": 7430071652446046477
+    },
+    {
+      "replicate": 82,
+      "position_seed": 899889765653459975,
+      "label_seed": 10193695525323008420,
+      "angle_seed": 14468012948632101963,
+      "amplitude_seed": 14610928366297635432,
+      "noise_seed": 17152351899915675780
+    },
+    {
+      "replicate": 83,
+      "position_seed": 2996501760071837497,
+      "label_seed": 9856341389169133909,
+      "angle_seed": 17441417504101320379,
+      "amplitude_seed": 7805298280954477144,
+      "noise_seed": 13157766511596939763
+    },
+    {
+      "replicate": 84,
+      "position_seed": 17007310658356839763,
+      "label_seed": 8787495782827032235,
+      "angle_seed": 14128060612818793349,
+      "amplitude_seed": 3655906840875643414,
+      "noise_seed": 13899491453118928768
+    },
+    {
+      "replicate": 85,
+      "position_seed": 10001950072058789126,
+      "label_seed": 1611456462851880286,
+      "angle_seed": 1191871208876038658,
+      "amplitude_seed": 13946941880906087841,
+      "noise_seed": 12625762373463184916
+    },
+    {
+      "replicate": 86,
+      "position_seed": 14098401390774136706,
+      "label_seed": 14601156327252037709,
+      "angle_seed": 4072124350689200196,
+      "amplitude_seed": 15480248808697445160,
+      "noise_seed": 10859049733772831808
+    },
+    {
+      "replicate": 87,
+      "position_seed": 8946315616600935267,
+      "label_seed": 14714652321799670425,
+      "angle_seed": 12737773285389376681,
+      "amplitude_seed": 2997898734287545379,
+      "noise_seed": 5585358761980071251
+    },
+    {
+      "replicate": 88,
+      "position_seed": 18381361236958033133,
+      "label_seed": 13310153803333606864,
+      "angle_seed": 17915755158626536992,
+      "amplitude_seed": 10519999947085357684,
+      "noise_seed": 15468771118230891720
+    },
+    {
+      "replicate": 89,
+      "position_seed": 11736362093722709179,
+      "label_seed": 1310736318404340675,
+      "angle_seed": 17187751847148131681,
+      "amplitude_seed": 14354829261661515549,
+      "noise_seed": 11736530436992237340
+    },
+    {
+      "replicate": 90,
+      "position_seed": 2090484196592838218,
+      "label_seed": 7847651960702394991,
+      "angle_seed": 5924357508124802134,
+      "amplitude_seed": 7132900700253382139,
+      "noise_seed": 2517300452837681737
+    },
+    {
+      "replicate": 91,
+      "position_seed": 154985159738729343,
+      "label_seed": 10086745207035810397,
+      "angle_seed": 14227904232390238322,
+      "amplitude_seed": 7183051758752615843,
+      "noise_seed": 819710144792520965
+    },
+    {
+      "replicate": 92,
+      "position_seed": 7526908907801234501,
+      "label_seed": 4428136883912355838,
+      "angle_seed": 14921562144003482057,
+      "amplitude_seed": 2836532894742413957,
+      "noise_seed": 11779284852312130705
+    },
+    {
+      "replicate": 93,
+      "position_seed": 15571924096253898887,
+      "label_seed": 13767595013123250388,
+      "angle_seed": 6505650834390977830,
+      "amplitude_seed": 8748788915504742034,
+      "noise_seed": 11109136900617837419
+    },
+    {
+      "replicate": 94,
+      "position_seed": 16206659908185066170,
+      "label_seed": 8647631068675661088,
+      "angle_seed": 6032975473956729523,
+      "amplitude_seed": 12331161985822717664,
+      "noise_seed": 10276866932180642611
+    },
+    {
+      "replicate": 95,
+      "position_seed": 8231842707282636622,
+      "label_seed": 7701525314713184860,
+      "angle_seed": 14988086449067074334,
+      "amplitude_seed": 8478860972591853694,
+      "noise_seed": 2183667472859369130
+    },
+    {
+      "replicate": 96,
+      "position_seed": 1549156356290459466,
+      "label_seed": 16780678194886573568,
+      "angle_seed": 14701448381181592246,
+      "amplitude_seed": 8780035836697715506,
+      "noise_seed": 1615792590998391562
+    },
+    {
+      "replicate": 97,
+      "position_seed": 8408028989430085122,
+      "label_seed": 3447093728725150357,
+      "angle_seed": 5427604862902000345,
+      "amplitude_seed": 16311268701463258100,
+      "noise_seed": 15328069169693507905
+    },
+    {
+      "replicate": 98,
+      "position_seed": 13218456398732396672,
+      "label_seed": 5713007747285206948,
+      "angle_seed": 3889213184219841778,
+      "amplitude_seed": 15303583396158285589,
+      "noise_seed": 16358770135853764087
+    },
+    {
+      "replicate": 99,
+      "position_seed": 10963852257540325252,
+      "label_seed": 7558276990830860159,
+      "angle_seed": 12608057688323918879,
+      "amplitude_seed": 17700312989613541657,
+      "noise_seed": 15852461998652260363
+    },
+    {
+      "replicate": 100,
+      "position_seed": 14031802759021604045,
+      "label_seed": 17541093791528385357,
+      "angle_seed": 5953578328560340096,
+      "amplitude_seed": 14179746058874358436,
+      "noise_seed": 13742526754749440436
+    },
+    {
+      "replicate": 101,
+      "position_seed": 14179668792900833902,
+      "label_seed": 17224675154217166498,
+      "angle_seed": 6675901003794520256,
+      "amplitude_seed": 6022097048725747590,
+      "noise_seed": 5043061038863110888
+    },
+    {
+      "replicate": 102,
+      "position_seed": 15808471644232041805,
+      "label_seed": 5334285294665676296,
+      "angle_seed": 16404437267117992529,
+      "amplitude_seed": 5293679568129500496,
+      "noise_seed": 7494604304475637111
+    },
+    {
+      "replicate": 103,
+      "position_seed": 15867316955203799151,
+      "label_seed": 10956522792051883508,
+      "angle_seed": 11921185607956665015,
+      "amplitude_seed": 956140013347975345,
+      "noise_seed": 10474757170110516679
+    },
+    {
+      "replicate": 104,
+      "position_seed": 14456578604787702504,
+      "label_seed": 9511606222415064289,
+      "angle_seed": 18304866835860125170,
+      "amplitude_seed": 12505499904634024236,
+      "noise_seed": 14476967846297956530
+    },
+    {
+      "replicate": 105,
+      "position_seed": 13464848816475618125,
+      "label_seed": 1449215131100525895,
+      "angle_seed": 8666990971156386175,
+      "amplitude_seed": 14919272858468810025,
+      "noise_seed": 9794685946998999958
+    },
+    {
+      "replicate": 106,
+      "position_seed": 4750257805915380310,
+      "label_seed": 5272386524776899906,
+      "angle_seed": 6562907550493656554,
+      "amplitude_seed": 16813347053651718877,
+      "noise_seed": 12479006145103015735
+    },
+    {
+      "replicate": 107,
+      "position_seed": 16538571860885302164,
+      "label_seed": 5528189916433026143,
+      "angle_seed": 15211905639132191205,
+      "amplitude_seed": 6885726641132061050,
+      "noise_seed": 7483403860205857492
+    },
+    {
+      "replicate": 108,
+      "position_seed": 6404809594028621608,
+      "label_seed": 6169770931945281905,
+      "angle_seed": 12275968661421087295,
+      "amplitude_seed": 13998427793134258321,
+      "noise_seed": 1282133575206265336
+    },
+    {
+      "replicate": 109,
+      "position_seed": 612785536267057880,
+      "label_seed": 3331028077902446589,
+      "angle_seed": 18286127800859984149,
+      "amplitude_seed": 14049124929268918215,
+      "noise_seed": 3504799813265285530
+    },
+    {
+      "replicate": 110,
+      "position_seed": 6117129668191548760,
+      "label_seed": 15299928613716140507,
+      "angle_seed": 9096042748170343156,
+      "amplitude_seed": 14648619395688636042,
+      "noise_seed": 8355509562054243933
+    },
+    {
+      "replicate": 111,
+      "position_seed": 6349163086158417617,
+      "label_seed": 10603342156592507180,
+      "angle_seed": 14967653320714741685,
+      "amplitude_seed": 5967105027720822378,
+      "noise_seed": 531816206357876049
+    },
+    {
+      "replicate": 112,
+      "position_seed": 3109346099053552883,
+      "label_seed": 9544509019530714488,
+      "angle_seed": 8925589888275779348,
+      "amplitude_seed": 1226697372700529972,
+      "noise_seed": 2803523889865491672
+    },
+    {
+      "replicate": 113,
+      "position_seed": 9389887462700717716,
+      "label_seed": 5362952141636509163,
+      "angle_seed": 6147192808375045755,
+      "amplitude_seed": 11314096087314820105,
+      "noise_seed": 13192122813289129167
+    },
+    {
+      "replicate": 114,
+      "position_seed": 5945625262588288085,
+      "label_seed": 14052463246563907558,
+      "angle_seed": 4531527358917077144,
+      "amplitude_seed": 5916098038691774953,
+      "noise_seed": 12883795261652976690
+    },
+    {
+      "replicate": 115,
+      "position_seed": 9766597807295614441,
+      "label_seed": 8130136749865617010,
+      "angle_seed": 6506176549474535026,
+      "amplitude_seed": 14008358186576688883,
+      "noise_seed": 14101850529058976460
+    },
+    {
+      "replicate": 116,
+      "position_seed": 320600405796350019,
+      "label_seed": 13367679756476608276,
+      "angle_seed": 1325966968306357125,
+      "amplitude_seed": 555954530461962991,
+      "noise_seed": 5242930003903187671
+    },
+    {
+      "replicate": 117,
+      "position_seed": 8494842035467741546,
+      "label_seed": 11009526105471736176,
+      "angle_seed": 11874165566642337793,
+      "amplitude_seed": 16794354152946497419,
+      "noise_seed": 12100584494354962547
+    },
+    {
+      "replicate": 118,
+      "position_seed": 2085536571840851388,
+      "label_seed": 14508651225299594094,
+      "angle_seed": 13573233589990174978,
+      "amplitude_seed": 17441088250160454886,
+      "noise_seed": 17778000880962591543
+    },
+    {
+      "replicate": 119,
+      "position_seed": 1351911716855622348,
+      "label_seed": 6892090477568984751,
+      "angle_seed": 9373071985140143544,
+      "amplitude_seed": 8688475174397421718,
+      "noise_seed": 14819045672960399367
+    },
+    {
+      "replicate": 120,
+      "position_seed": 12167073937827501664,
+      "label_seed": 13816789809398957767,
+      "angle_seed": 6195551856218190697,
+      "amplitude_seed": 11806678697946888050,
+      "noise_seed": 6238851672467781287
+    },
+    {
+      "replicate": 121,
+      "position_seed": 3691171042365473856,
+      "label_seed": 1388459758182257301,
+      "angle_seed": 23810650932781128,
+      "amplitude_seed": 5651955711432856351,
+      "noise_seed": 8927023397687208399
+    },
+    {
+      "replicate": 122,
+      "position_seed": 8817797509620033857,
+      "label_seed": 7353304772404731152,
+      "angle_seed": 6416885222838592410,
+      "amplitude_seed": 10555749131219280832,
+      "noise_seed": 14887456625325773703
+    },
+    {
+      "replicate": 123,
+      "position_seed": 6533694433739763687,
+      "label_seed": 1742091231401309262,
+      "angle_seed": 4089228802228910819,
+      "amplitude_seed": 5528418429042908563,
+      "noise_seed": 15603921988398010029
+    },
+    {
+      "replicate": 124,
+      "position_seed": 18226306274230771918,
+      "label_seed": 13460644188302759025,
+      "angle_seed": 8198353897580463555,
+      "amplitude_seed": 6620631017905643597,
+      "noise_seed": 3486381014620554245
+    },
+    {
+      "replicate": 125,
+      "position_seed": 16657679467334476116,
+      "label_seed": 9359430242796194474,
+      "angle_seed": 494655366204259413,
+      "amplitude_seed": 7418569271865649350,
+      "noise_seed": 16826096601215480256
+    },
+    {
+      "replicate": 126,
+      "position_seed": 9725752579294361024,
+      "label_seed": 6011256170923163307,
+      "angle_seed": 18321171349624390195,
+      "amplitude_seed": 10664225014040075834,
+      "noise_seed": 11881743822088514809
+    },
+    {
+      "replicate": 127,
+      "position_seed": 8050432108915315324,
+      "label_seed": 6833872747770080727,
+      "angle_seed": 3404134075829035747,
+      "amplitude_seed": 2842522111869947442,
+      "noise_seed": 11558357768246558594
+    },
+    {
+      "replicate": 128,
+      "position_seed": 8737200315343892800,
+      "label_seed": 15829274557608103314,
+      "angle_seed": 14849348914273075281,
+      "amplitude_seed": 7012106192900032153,
+      "noise_seed": 14841582483345381261
+    },
+    {
+      "replicate": 129,
+      "position_seed": 1434773994401900386,
+      "label_seed": 17543689869840061848,
+      "angle_seed": 9944104563494233080,
+      "amplitude_seed": 8791618611478247312,
+      "noise_seed": 6723309492074853520
+    },
+    {
+      "replicate": 130,
+      "position_seed": 1521001057165921882,
+      "label_seed": 11953847785217255801,
+      "angle_seed": 10706056666842695879,
+      "amplitude_seed": 3040873596042247576,
+      "noise_seed": 13708210190188840397
+    },
+    {
+      "replicate": 131,
+      "position_seed": 2011524065690984644,
+      "label_seed": 7331818716227014486,
+      "angle_seed": 16822683805257417115,
+      "amplitude_seed": 7009338323969840618,
+      "noise_seed": 8465482294409675307
+    },
+    {
+      "replicate": 132,
+      "position_seed": 13221684789670164864,
+      "label_seed": 11534036801167618211,
+      "angle_seed": 12857177027997160961,
+      "amplitude_seed": 9241496983489784668,
+      "noise_seed": 5447893374820323727
+    },
+    {
+      "replicate": 133,
+      "position_seed": 11390325266773929149,
+      "label_seed": 1358866926305330048,
+      "angle_seed": 10420405744458528466,
+      "amplitude_seed": 16340443273625803359,
+      "noise_seed": 8977877917143843113
+    },
+    {
+      "replicate": 134,
+      "position_seed": 1620851747975938018,
+      "label_seed": 9319087696953853788,
+      "angle_seed": 1815297519397379446,
+      "amplitude_seed": 2195719690953951202,
+      "noise_seed": 2890054313931821958
+    },
+    {
+      "replicate": 135,
+      "position_seed": 16976185551930851647,
+      "label_seed": 10402086236577654352,
+      "angle_seed": 13915934450867412837,
+      "amplitude_seed": 12526338888403957234,
+      "noise_seed": 498000678615284513
+    },
+    {
+      "replicate": 136,
+      "position_seed": 9894184865164701841,
+      "label_seed": 15884725901027397159,
+      "angle_seed": 1178881286749071874,
+      "amplitude_seed": 5134211087840064603,
+      "noise_seed": 5724278438808574678
+    },
+    {
+      "replicate": 137,
+      "position_seed": 7117237229765057866,
+      "label_seed": 17594577824835673739,
+      "angle_seed": 15554086996324065840,
+      "amplitude_seed": 17125550470727033908,
+      "noise_seed": 8980622999703118595
+    },
+    {
+      "replicate": 138,
+      "position_seed": 7177409890590409979,
+      "label_seed": 3361915521288459615,
+      "angle_seed": 3946788708740118834,
+      "amplitude_seed": 16667115540900799821,
+      "noise_seed": 8912210783937691050
+    },
+    {
+      "replicate": 139,
+      "position_seed": 11074738141863507618,
+      "label_seed": 629808587582121052,
+      "angle_seed": 5124231339773575937,
+      "amplitude_seed": 14535890652696405157,
+      "noise_seed": 7946351400042565636
+    },
+    {
+      "replicate": 140,
+      "position_seed": 17162697298739209040,
+      "label_seed": 2256350722765132398,
+      "angle_seed": 9034853156394044034,
+      "amplitude_seed": 16156981202948851460,
+      "noise_seed": 18092061272313906816
+    },
+    {
+      "replicate": 141,
+      "position_seed": 14934847005005743083,
+      "label_seed": 13633254042107102955,
+      "angle_seed": 4974882408400091516,
+      "amplitude_seed": 11924701794123967329,
+      "noise_seed": 12541907702726920844
+    },
+    {
+      "replicate": 142,
+      "position_seed": 7295609060481296562,
+      "label_seed": 4842572736760027181,
+      "angle_seed": 16323262706810288828,
+      "amplitude_seed": 7149403035693523435,
+      "noise_seed": 16476773501018015469
+    },
+    {
+      "replicate": 143,
+      "position_seed": 15392063361641363443,
+      "label_seed": 5887560320801904539,
+      "angle_seed": 10393753869731129614,
+      "amplitude_seed": 11895292175558328626,
+      "noise_seed": 6891316167617778183
+    },
+    {
+      "replicate": 144,
+      "position_seed": 13613215895586030158,
+      "label_seed": 16621080117957556676,
+      "angle_seed": 506738645661891146,
+      "amplitude_seed": 15121995790734597903,
+      "noise_seed": 13746999505124424477
+    },
+    {
+      "replicate": 145,
+      "position_seed": 3160989057691399943,
+      "label_seed": 8812224653264310044,
+      "angle_seed": 6205514802770473700,
+      "amplitude_seed": 9091549409538157721,
+      "noise_seed": 6634348811237061576
+    },
+    {
+      "replicate": 146,
+      "position_seed": 17875439910547626886,
+      "label_seed": 10670323096266553985,
+      "angle_seed": 9159306279023463361,
+      "amplitude_seed": 16002909494442645758,
+      "noise_seed": 17052676574058838535
+    },
+    {
+      "replicate": 147,
+      "position_seed": 2660697282455844723,
+      "label_seed": 8256895952955456156,
+      "angle_seed": 11826330868059383916,
+      "amplitude_seed": 2192847166982089649,
+      "noise_seed": 8460209743904679098
+    },
+    {
+      "replicate": 148,
+      "position_seed": 5068301495396692729,
+      "label_seed": 300589194298966125,
+      "angle_seed": 4494681569012591722,
+      "amplitude_seed": 13135743325965287414,
+      "noise_seed": 6332081201337117861
+    },
+    {
+      "replicate": 149,
+      "position_seed": 15024287745933239503,
+      "label_seed": 7607710063909954872,
+      "angle_seed": 4297362352154453772,
+      "amplitude_seed": 12949365535368449905,
+      "noise_seed": 774365635929282499
+    },
+    {
+      "replicate": 150,
+      "position_seed": 18003620474926423333,
+      "label_seed": 15089211372124007739,
+      "angle_seed": 7064714805964194208,
+      "amplitude_seed": 3915065261491401365,
+      "noise_seed": 1814350899434138202
+    },
+    {
+      "replicate": 151,
+      "position_seed": 13832085224273095946,
+      "label_seed": 17244716063922842980,
+      "angle_seed": 5137969227765446775,
+      "amplitude_seed": 16185862689521430750,
+      "noise_seed": 17869699832427860921
+    },
+    {
+      "replicate": 152,
+      "position_seed": 2484596428525447235,
+      "label_seed": 15829039462473928357,
+      "angle_seed": 13710051488521903329,
+      "amplitude_seed": 228563608026725624,
+      "noise_seed": 4900453571762154361
+    },
+    {
+      "replicate": 153,
+      "position_seed": 12885426297227939454,
+      "label_seed": 7273301839195890488,
+      "angle_seed": 15025004817463721167,
+      "amplitude_seed": 7940133805246868024,
+      "noise_seed": 7203994383119981084
+    },
+    {
+      "replicate": 154,
+      "position_seed": 10143158308383899510,
+      "label_seed": 10062938866243108750,
+      "angle_seed": 7319782147128023954,
+      "amplitude_seed": 143607986608699882,
+      "noise_seed": 16635206680235559114
+    },
+    {
+      "replicate": 155,
+      "position_seed": 8811910040515966545,
+      "label_seed": 311700193759066892,
+      "angle_seed": 8253915395526116284,
+      "amplitude_seed": 12644022554647272574,
+      "noise_seed": 16905892093045772910
+    },
+    {
+      "replicate": 156,
+      "position_seed": 2685830827042126778,
+      "label_seed": 3068240174837194499,
+      "angle_seed": 14227796444420412448,
+      "amplitude_seed": 11065461402136105852,
+      "noise_seed": 5443168080651802687
+    },
+    {
+      "replicate": 157,
+      "position_seed": 5239992322530260172,
+      "label_seed": 13189416867628020909,
+      "angle_seed": 12832091941236496766,
+      "amplitude_seed": 10307124779750949016,
+      "noise_seed": 3122758740360482595
+    },
+    {
+      "replicate": 158,
+      "position_seed": 10148834085578247494,
+      "label_seed": 9905036661451837891,
+      "angle_seed": 10448785766938456703,
+      "amplitude_seed": 9234652814818086535,
+      "noise_seed": 13289037985776522582
+    },
+    {
+      "replicate": 159,
+      "position_seed": 17780382440547607143,
+      "label_seed": 15233239813211447057,
+      "angle_seed": 1828971083045368467,
+      "amplitude_seed": 18445203030270834103,
+      "noise_seed": 17851581167347959622
+    },
+    {
+      "replicate": 160,
+      "position_seed": 5640289115663005556,
+      "label_seed": 832888299335389545,
+      "angle_seed": 1678069929781701710,
+      "amplitude_seed": 9700766793022112667,
+      "noise_seed": 11648466894469514587
+    },
+    {
+      "replicate": 161,
+      "position_seed": 3702627616302658065,
+      "label_seed": 5410388297771410398,
+      "angle_seed": 15691532714622303938,
+      "amplitude_seed": 1313859362857396001,
+      "noise_seed": 2518887324910628355
+    },
+    {
+      "replicate": 162,
+      "position_seed": 6212825655077184052,
+      "label_seed": 10812371609237602381,
+      "angle_seed": 8169450004222311995,
+      "amplitude_seed": 9171665875638253368,
+      "noise_seed": 3455803430888271883
+    },
+    {
+      "replicate": 163,
+      "position_seed": 647515655681610326,
+      "label_seed": 16210468755978488330,
+      "angle_seed": 4979385149962844782,
+      "amplitude_seed": 12485571576696626304,
+      "noise_seed": 16209004263731789444
+    },
+    {
+      "replicate": 164,
+      "position_seed": 13888115146197969862,
+      "label_seed": 1247200766326558598,
+      "angle_seed": 12782718190823057953,
+      "amplitude_seed": 16107508314478281291,
+      "noise_seed": 10056575800239713966
+    },
+    {
+      "replicate": 165,
+      "position_seed": 785429326203257969,
+      "label_seed": 15774454948192354382,
+      "angle_seed": 3896526313485321400,
+      "amplitude_seed": 9645779434455373052,
+      "noise_seed": 2092106202480540674
+    },
+    {
+      "replicate": 166,
+      "position_seed": 17993407405940513207,
+      "label_seed": 14604774193009604111,
+      "angle_seed": 12510844493241140497,
+      "amplitude_seed": 6538341482775781867,
+      "noise_seed": 16808890763795435702
+    },
+    {
+      "replicate": 167,
+      "position_seed": 11201762006426128926,
+      "label_seed": 13588172447574967259,
+      "angle_seed": 4681548100094548926,
+      "amplitude_seed": 13528048915203021636,
+      "noise_seed": 11302350616154308650
+    },
+    {
+      "replicate": 168,
+      "position_seed": 5569307479183501107,
+      "label_seed": 14362790368926276462,
+      "angle_seed": 16253943020855597474,
+      "amplitude_seed": 1377227778647054647,
+      "noise_seed": 16436467355239383933
+    },
+    {
+      "replicate": 169,
+      "position_seed": 17230730559915087885,
+      "label_seed": 17925827676311638760,
+      "angle_seed": 17004859582938125368,
+      "amplitude_seed": 15238698459371084512,
+      "noise_seed": 17054667106148276217
+    },
+    {
+      "replicate": 170,
+      "position_seed": 8696974386367409598,
+      "label_seed": 11373066062073196121,
+      "angle_seed": 88841843126582266,
+      "amplitude_seed": 3734369488564295656,
+      "noise_seed": 9143283585636972734
+    },
+    {
+      "replicate": 171,
+      "position_seed": 11612016833201301443,
+      "label_seed": 7563443790659557133,
+      "angle_seed": 3348379221152347594,
+      "amplitude_seed": 15844050908682265798,
+      "noise_seed": 2244075775076485523
+    },
+    {
+      "replicate": 172,
+      "position_seed": 1309422572024624055,
+      "label_seed": 9939425131154542183,
+      "angle_seed": 2957698097964071426,
+      "amplitude_seed": 681612042776994807,
+      "noise_seed": 16065372155434096114
+    },
+    {
+      "replicate": 173,
+      "position_seed": 13492289304022192747,
+      "label_seed": 17058975385793988689,
+      "angle_seed": 4972071676683444153,
+      "amplitude_seed": 7892966394378679467,
+      "noise_seed": 11611544662516988681
+    },
+    {
+      "replicate": 174,
+      "position_seed": 17768052199060844125,
+      "label_seed": 17773567152546158117,
+      "angle_seed": 5128683543377943271,
+      "amplitude_seed": 572732034068586433,
+      "noise_seed": 11137948439831710486
+    },
+    {
+      "replicate": 175,
+      "position_seed": 2446036842922574111,
+      "label_seed": 4568703558872070115,
+      "angle_seed": 15746071053325833397,
+      "amplitude_seed": 10331810920375372915,
+      "noise_seed": 9293328233043762345
+    },
+    {
+      "replicate": 176,
+      "position_seed": 10232666376275908563,
+      "label_seed": 13384478228935875927,
+      "angle_seed": 13081253350614098443,
+      "amplitude_seed": 18130922715463416514,
+      "noise_seed": 16803129219304158282
+    },
+    {
+      "replicate": 177,
+      "position_seed": 18176581013167045004,
+      "label_seed": 478504445592221632,
+      "angle_seed": 6348381705979332289,
+      "amplitude_seed": 4197130813567661579,
+      "noise_seed": 1459715974645165823
+    },
+    {
+      "replicate": 178,
+      "position_seed": 15122545888596730139,
+      "label_seed": 11592904485610578727,
+      "angle_seed": 3976728056530266796,
+      "amplitude_seed": 4186155217960386322,
+      "noise_seed": 5478686423065687885
+    },
+    {
+      "replicate": 179,
+      "position_seed": 11834979818739964985,
+      "label_seed": 11164965064330750322,
+      "angle_seed": 15623592748392309047,
+      "amplitude_seed": 9855287142214071139,
+      "noise_seed": 13482788746100276496
+    },
+    {
+      "replicate": 180,
+      "position_seed": 14229133783837274473,
+      "label_seed": 13513182685845389444,
+      "angle_seed": 266199897024336782,
+      "amplitude_seed": 2625366994597846128,
+      "noise_seed": 4882815529296333313
+    },
+    {
+      "replicate": 181,
+      "position_seed": 10838824369638321083,
+      "label_seed": 7239718609848367801,
+      "angle_seed": 8131479812778589114,
+      "amplitude_seed": 9628442039468879287,
+      "noise_seed": 18378083771530021691
+    },
+    {
+      "replicate": 182,
+      "position_seed": 16452636769642306977,
+      "label_seed": 8068880594511511962,
+      "angle_seed": 10217584358233521219,
+      "amplitude_seed": 12930758725989645521,
+      "noise_seed": 14547244572910062177
+    },
+    {
+      "replicate": 183,
+      "position_seed": 15315722924291807945,
+      "label_seed": 6474920212267460441,
+      "angle_seed": 8771923445129718612,
+      "amplitude_seed": 8281393008879679758,
+      "noise_seed": 3314022293587581971
+    },
+    {
+      "replicate": 184,
+      "position_seed": 9433673536993549440,
+      "label_seed": 9172244541256779902,
+      "angle_seed": 9106819045707655391,
+      "amplitude_seed": 5370003380604994180,
+      "noise_seed": 15968790638068635290
+    },
+    {
+      "replicate": 185,
+      "position_seed": 3217033246134872311,
+      "label_seed": 4638089891769504320,
+      "angle_seed": 10746869117072574789,
+      "amplitude_seed": 12986842386145926766,
+      "noise_seed": 7413409036946516947
+    },
+    {
+      "replicate": 186,
+      "position_seed": 2057947807862240008,
+      "label_seed": 13894574275475820187,
+      "angle_seed": 2585838301771636705,
+      "amplitude_seed": 13242407632431193125,
+      "noise_seed": 3103119178426738742
+    },
+    {
+      "replicate": 187,
+      "position_seed": 13508480463961956729,
+      "label_seed": 7167222638956836705,
+      "angle_seed": 5760818536345702466,
+      "amplitude_seed": 5188090209483338629,
+      "noise_seed": 738241227610975587
+    },
+    {
+      "replicate": 188,
+      "position_seed": 1546539467332856863,
+      "label_seed": 6854759658996132414,
+      "angle_seed": 10905833983628290625,
+      "amplitude_seed": 8565371098982955396,
+      "noise_seed": 15005135348347279194
+    },
+    {
+      "replicate": 189,
+      "position_seed": 16878016696225107512,
+      "label_seed": 15524632072209994436,
+      "angle_seed": 10285606100268553230,
+      "amplitude_seed": 10687521546879670722,
+      "noise_seed": 14358639018979049674
+    },
+    {
+      "replicate": 190,
+      "position_seed": 6457888565996521937,
+      "label_seed": 14684171755932511462,
+      "angle_seed": 793849695175427096,
+      "amplitude_seed": 10137912989904898352,
+      "noise_seed": 11444697528508322957
+    },
+    {
+      "replicate": 191,
+      "position_seed": 14173071038505823733,
+      "label_seed": 9889479869245176311,
+      "angle_seed": 404160324954639876,
+      "amplitude_seed": 9221101941627532652,
+      "noise_seed": 5619626093641158817
+    },
+    {
+      "replicate": 192,
+      "position_seed": 8788689665203836392,
+      "label_seed": 1397723631149720171,
+      "angle_seed": 2414736140062398183,
+      "amplitude_seed": 3345945622397546954,
+      "noise_seed": 9139932777453095578
+    },
+    {
+      "replicate": 193,
+      "position_seed": 18331018666708808532,
+      "label_seed": 12078237159439162635,
+      "angle_seed": 6596047933171454816,
+      "amplitude_seed": 658744889971167204,
+      "noise_seed": 4787315634601587867
+    },
+    {
+      "replicate": 194,
+      "position_seed": 11836186707002534922,
+      "label_seed": 13608974042059428516,
+      "angle_seed": 17129232231144861136,
+      "amplitude_seed": 8164294621728998560,
+      "noise_seed": 4080411654837626008
+    },
+    {
+      "replicate": 195,
+      "position_seed": 224474294215421544,
+      "label_seed": 3798973443957936373,
+      "angle_seed": 17522010643498982759,
+      "amplitude_seed": 8273789904157586605,
+      "noise_seed": 11502942032743555512
+    },
+    {
+      "replicate": 196,
+      "position_seed": 16191710507580300084,
+      "label_seed": 5920860081591989342,
+      "angle_seed": 4672283957389613463,
+      "amplitude_seed": 1570902834376654814,
+      "noise_seed": 668838641664360954
+    },
+    {
+      "replicate": 197,
+      "position_seed": 4353952866657351891,
+      "label_seed": 10672495968750238611,
+      "angle_seed": 17465229713313628299,
+      "amplitude_seed": 8812154124464491549,
+      "noise_seed": 13416692254900779789
+    },
+    {
+      "replicate": 198,
+      "position_seed": 1900641604357322045,
+      "label_seed": 16669458730046450999,
+      "angle_seed": 7891439428676457182,
+      "amplitude_seed": 1444841003234227085,
+      "noise_seed": 12001158098518770090
+    },
+    {
+      "replicate": 199,
+      "position_seed": 6043223556631850969,
+      "label_seed": 14392189797475515936,
+      "angle_seed": 15606650459478676443,
+      "amplitude_seed": 17830952356624041618,
+      "noise_seed": 17262487207654191329
+    },
+    {
+      "replicate": 200,
+      "position_seed": 7586499894069773254,
+      "label_seed": 1429388663743446143,
+      "angle_seed": 3314353697285512140,
+      "amplitude_seed": 16975369153348824519,
+      "noise_seed": 17754925839175005270
+    },
+    {
+      "replicate": 201,
+      "position_seed": 4772150355425093624,
+      "label_seed": 4315576342152404357,
+      "angle_seed": 16708932004362543095,
+      "amplitude_seed": 9909069833724738652,
+      "noise_seed": 13699663275736253965
+    },
+    {
+      "replicate": 202,
+      "position_seed": 18415087116718679171,
+      "label_seed": 13823849586270247387,
+      "angle_seed": 2929981022094955286,
+      "amplitude_seed": 10856204986696940135,
+      "noise_seed": 5401663905035218899
+    },
+    {
+      "replicate": 203,
+      "position_seed": 9219132202003508644,
+      "label_seed": 5702555171126219356,
+      "angle_seed": 1364194681718928798,
+      "amplitude_seed": 11415808165060076862,
+      "noise_seed": 7062284466575316454
+    },
+    {
+      "replicate": 204,
+      "position_seed": 12090089409246549770,
+      "label_seed": 17116381136154437576,
+      "angle_seed": 5623532527435405647,
+      "amplitude_seed": 3412286118549474189,
+      "noise_seed": 3516828006898871811
+    },
+    {
+      "replicate": 205,
+      "position_seed": 5755254331673565990,
+      "label_seed": 9818498506285880854,
+      "angle_seed": 4940544765547726381,
+      "amplitude_seed": 7678844369870312330,
+      "noise_seed": 15073838110333653193
+    },
+    {
+      "replicate": 206,
+      "position_seed": 8293725830255153193,
+      "label_seed": 12090311638053799419,
+      "angle_seed": 2850352526188842236,
+      "amplitude_seed": 169550798754919510,
+      "noise_seed": 10254016080088471131
+    },
+    {
+      "replicate": 207,
+      "position_seed": 10709014958967327985,
+      "label_seed": 5704724265148438193,
+      "angle_seed": 8498218956398598786,
+      "amplitude_seed": 17637657598187532950,
+      "noise_seed": 15022492738786876940
+    },
+    {
+      "replicate": 208,
+      "position_seed": 7716551733272121374,
+      "label_seed": 6458371724243637584,
+      "angle_seed": 1597863621369939305,
+      "amplitude_seed": 2501803983572095544,
+      "noise_seed": 7781129544399713824
+    },
+    {
+      "replicate": 209,
+      "position_seed": 7354583886842039012,
+      "label_seed": 14398257754996801575,
+      "angle_seed": 15868754004975188867,
+      "amplitude_seed": 15965338834692394560,
+      "noise_seed": 1758881109485196137
+    },
+    {
+      "replicate": 210,
+      "position_seed": 8215172276557800209,
+      "label_seed": 997654269764756909,
+      "angle_seed": 16779983667861832641,
+      "amplitude_seed": 1203336230135534720,
+      "noise_seed": 10763600368799392544
+    },
+    {
+      "replicate": 211,
+      "position_seed": 11915150729668808194,
+      "label_seed": 14457459291896125738,
+      "angle_seed": 8195721640381182164,
+      "amplitude_seed": 11724992053215422560,
+      "noise_seed": 16599940729024014056
+    },
+    {
+      "replicate": 212,
+      "position_seed": 16693627846370107783,
+      "label_seed": 4114662715854019709,
+      "angle_seed": 17158424252196229111,
+      "amplitude_seed": 11730485954668212997,
+      "noise_seed": 14711497683532568047
+    },
+    {
+      "replicate": 213,
+      "position_seed": 8206536260676428135,
+      "label_seed": 5734573256633598871,
+      "angle_seed": 14780717452753416187,
+      "amplitude_seed": 1697005494972686397,
+      "noise_seed": 8954738537550129232
+    },
+    {
+      "replicate": 214,
+      "position_seed": 10984241464074942036,
+      "label_seed": 17726292886194248556,
+      "angle_seed": 18197878325485364219,
+      "amplitude_seed": 14992985039605632171,
+      "noise_seed": 15020706600058574389
+    },
+    {
+      "replicate": 215,
+      "position_seed": 4829225688508001963,
+      "label_seed": 5065252113961958391,
+      "angle_seed": 4540563421133822451,
+      "amplitude_seed": 15517659191149609580,
+      "noise_seed": 8194384842568496926
+    },
+    {
+      "replicate": 216,
+      "position_seed": 15722163941384080170,
+      "label_seed": 12045943326915556074,
+      "angle_seed": 18209830351755819382,
+      "amplitude_seed": 15416328032845276593,
+      "noise_seed": 15872897913708661729
+    },
+    {
+      "replicate": 217,
+      "position_seed": 916557711916273246,
+      "label_seed": 17977945652540043922,
+      "angle_seed": 10879013704701056507,
+      "amplitude_seed": 5256979811688458809,
+      "noise_seed": 12017358661373044239
+    },
+    {
+      "replicate": 218,
+      "position_seed": 7646860724022624426,
+      "label_seed": 14023737285015171602,
+      "angle_seed": 1898523867787310718,
+      "amplitude_seed": 7252287263740023609,
+      "noise_seed": 8248459522651639800
+    },
+    {
+      "replicate": 219,
+      "position_seed": 7161778833959562007,
+      "label_seed": 1562879585808616162,
+      "angle_seed": 7435678286073005287,
+      "amplitude_seed": 15159843396681659026,
+      "noise_seed": 12532219136545051731
+    },
+    {
+      "replicate": 220,
+      "position_seed": 9957397069159638307,
+      "label_seed": 7848226796300350328,
+      "angle_seed": 1848240367132122626,
+      "amplitude_seed": 17097989449706634748,
+      "noise_seed": 918038878266858636
+    },
+    {
+      "replicate": 221,
+      "position_seed": 14031961214578186973,
+      "label_seed": 16100021974759302260,
+      "angle_seed": 8557539343165308247,
+      "amplitude_seed": 3159908652204145825,
+      "noise_seed": 9974697346665007702
+    },
+    {
+      "replicate": 222,
+      "position_seed": 9810603684549948374,
+      "label_seed": 6421276888435389485,
+      "angle_seed": 7248295413301397097,
+      "amplitude_seed": 13230634221302117701,
+      "noise_seed": 12139296509546167325
+    },
+    {
+      "replicate": 223,
+      "position_seed": 4484218491715114724,
+      "label_seed": 10676130682556713453,
+      "angle_seed": 18142404425212654599,
+      "amplitude_seed": 946335723366974361,
+      "noise_seed": 3824220773310185665
+    },
+    {
+      "replicate": 224,
+      "position_seed": 7749794801645232278,
+      "label_seed": 13946520564360414630,
+      "angle_seed": 8288701173396129993,
+      "amplitude_seed": 1177409759597483589,
+      "noise_seed": 15291723736805475225
+    },
+    {
+      "replicate": 225,
+      "position_seed": 6900757477643677574,
+      "label_seed": 7416223130738884308,
+      "angle_seed": 13378361770022270286,
+      "amplitude_seed": 16411027430324553777,
+      "noise_seed": 1811339383088397891
+    },
+    {
+      "replicate": 226,
+      "position_seed": 17615993670232485550,
+      "label_seed": 18061168342340543729,
+      "angle_seed": 2733163105906303768,
+      "amplitude_seed": 16710509525424536033,
+      "noise_seed": 13093974331957394670
+    },
+    {
+      "replicate": 227,
+      "position_seed": 7591725259012018411,
+      "label_seed": 7752092059338817892,
+      "angle_seed": 5715869103561762102,
+      "amplitude_seed": 12012974850510392903,
+      "noise_seed": 12380564484228191856
+    },
+    {
+      "replicate": 228,
+      "position_seed": 9662529871321572335,
+      "label_seed": 12103499171269417271,
+      "angle_seed": 7195654997819202578,
+      "amplitude_seed": 2615342353553763940,
+      "noise_seed": 16457198444219241734
+    },
+    {
+      "replicate": 229,
+      "position_seed": 9705129018584941914,
+      "label_seed": 5681661841137626629,
+      "angle_seed": 18177184789813342749,
+      "amplitude_seed": 16895836976270862056,
+      "noise_seed": 10431364835886093688
+    },
+    {
+      "replicate": 230,
+      "position_seed": 10337334676874847919,
+      "label_seed": 14791371158249427236,
+      "angle_seed": 2657081860786415173,
+      "amplitude_seed": 15461554294541915904,
+      "noise_seed": 8144984259279034596
+    },
+    {
+      "replicate": 231,
+      "position_seed": 13974825431450441071,
+      "label_seed": 13616905255437178000,
+      "angle_seed": 10631033260957819230,
+      "amplitude_seed": 6478348514153289946,
+      "noise_seed": 7409727831639054997
+    },
+    {
+      "replicate": 232,
+      "position_seed": 15572116971175646083,
+      "label_seed": 1497617373869343464,
+      "angle_seed": 728028297945091876,
+      "amplitude_seed": 96974175654899023,
+      "noise_seed": 2827409449662160427
+    },
+    {
+      "replicate": 233,
+      "position_seed": 16030170552610525442,
+      "label_seed": 3712560845355427324,
+      "angle_seed": 8155054104387685510,
+      "amplitude_seed": 9007928518693591308,
+      "noise_seed": 8722906078451798979
+    },
+    {
+      "replicate": 234,
+      "position_seed": 6079160905971933996,
+      "label_seed": 9538035049864712358,
+      "angle_seed": 10304285055554075797,
+      "amplitude_seed": 17771465505315738383,
+      "noise_seed": 1043290342371567638
+    },
+    {
+      "replicate": 235,
+      "position_seed": 10335473094879216363,
+      "label_seed": 11312833538095032084,
+      "angle_seed": 7990354182716259669,
+      "amplitude_seed": 7886129319879981334,
+      "noise_seed": 825905863724488507
+    },
+    {
+      "replicate": 236,
+      "position_seed": 11432247863018347306,
+      "label_seed": 7743671767781496167,
+      "angle_seed": 6055281326537302219,
+      "amplitude_seed": 10569523271244502688,
+      "noise_seed": 10430527018012932517
+    },
+    {
+      "replicate": 237,
+      "position_seed": 13182483648551457509,
+      "label_seed": 12554398393582369107,
+      "angle_seed": 7848588748103749866,
+      "amplitude_seed": 17690292884766043636,
+      "noise_seed": 1544236833606726595
+    },
+    {
+      "replicate": 238,
+      "position_seed": 16482490087325802114,
+      "label_seed": 1500192733468383706,
+      "angle_seed": 5037011438833840915,
+      "amplitude_seed": 4158997716083904628,
+      "noise_seed": 339860429100920755
+    },
+    {
+      "replicate": 239,
+      "position_seed": 13914337179401049084,
+      "label_seed": 294618603266941805,
+      "angle_seed": 5652695129789219566,
+      "amplitude_seed": 2815135807479437276,
+      "noise_seed": 14804005539667758287
+    },
+    {
+      "replicate": 240,
+      "position_seed": 9127199336844961325,
+      "label_seed": 10134274724750633611,
+      "angle_seed": 14705829847657213356,
+      "amplitude_seed": 2277336483849614988,
+      "noise_seed": 8344114897175530298
+    },
+    {
+      "replicate": 241,
+      "position_seed": 4834693147716372073,
+      "label_seed": 11261004242176604510,
+      "angle_seed": 16934662235194384473,
+      "amplitude_seed": 10351627356041291259,
+      "noise_seed": 12229222988567700860
+    },
+    {
+      "replicate": 242,
+      "position_seed": 12357847155911443857,
+      "label_seed": 3608678217005479326,
+      "angle_seed": 6736853941177847104,
+      "amplitude_seed": 10459563830371860614,
+      "noise_seed": 4835977013169187570
+    },
+    {
+      "replicate": 243,
+      "position_seed": 2805112281411234641,
+      "label_seed": 14232057646944142573,
+      "angle_seed": 17732291398902865111,
+      "amplitude_seed": 12300583090477472863,
+      "noise_seed": 3416883707120127793
+    },
+    {
+      "replicate": 244,
+      "position_seed": 2864125794482010798,
+      "label_seed": 4774603870876126136,
+      "angle_seed": 6317527750222751130,
+      "amplitude_seed": 12070783176395066924,
+      "noise_seed": 17046763567099128856
+    },
+    {
+      "replicate": 245,
+      "position_seed": 12608930860916795637,
+      "label_seed": 4048097869588177321,
+      "angle_seed": 9928124387408151030,
+      "amplitude_seed": 7024603422808688113,
+      "noise_seed": 3656742233991463077
+    },
+    {
+      "replicate": 246,
+      "position_seed": 8863699866925110749,
+      "label_seed": 13371280171335827994,
+      "angle_seed": 3652344348480963240,
+      "amplitude_seed": 2278706897217127836,
+      "noise_seed": 14864356345546126270
+    },
+    {
+      "replicate": 247,
+      "position_seed": 2620220067404055614,
+      "label_seed": 16964597043943108301,
+      "angle_seed": 16438169966182084148,
+      "amplitude_seed": 15961585610596253535,
+      "noise_seed": 17036654316498392674
+    },
+    {
+      "replicate": 248,
+      "position_seed": 1177960071438381157,
+      "label_seed": 514477312909700017,
+      "angle_seed": 3161116667462037731,
+      "amplitude_seed": 7952918820959231297,
+      "noise_seed": 2483800280425894500
+    },
+    {
+      "replicate": 249,
+      "position_seed": 17029233061400677599,
+      "label_seed": 10843920042392819117,
+      "angle_seed": 7077214946088284151,
+      "amplitude_seed": 3883315743227268955,
+      "noise_seed": 8289325657454886043
+    },
+    {
+      "replicate": 250,
+      "position_seed": 5305159658478024627,
+      "label_seed": 5797933779909336582,
+      "angle_seed": 12477290273901507699,
+      "amplitude_seed": 10234577839421746500,
+      "noise_seed": 16874764867332964017
+    },
+    {
+      "replicate": 251,
+      "position_seed": 5749226730762556578,
+      "label_seed": 7355725010636984521,
+      "angle_seed": 11767570275861038305,
+      "amplitude_seed": 366587760452071827,
+      "noise_seed": 10939825393129582967
+    },
+    {
+      "replicate": 252,
+      "position_seed": 16479886955717937372,
+      "label_seed": 17579034671205004825,
+      "angle_seed": 4038034773670608839,
+      "amplitude_seed": 3932646796984172570,
+      "noise_seed": 14429935038891325328
+    },
+    {
+      "replicate": 253,
+      "position_seed": 2780618310291081523,
+      "label_seed": 16770335796010779211,
+      "angle_seed": 8131727613673002154,
+      "amplitude_seed": 4327089317971299928,
+      "noise_seed": 7525676986523516492
+    },
+    {
+      "replicate": 254,
+      "position_seed": 9717404967408066094,
+      "label_seed": 9935330383222594757,
+      "angle_seed": 17434036783487092317,
+      "amplitude_seed": 13417627984110178055,
+      "noise_seed": 17289566575466918118
+    },
+    {
+      "replicate": 255,
+      "position_seed": 12907400082254380758,
+      "label_seed": 18386349674308868238,
+      "angle_seed": 7385650900836941226,
+      "amplitude_seed": 1140990858043811489,
+      "noise_seed": 4303096030379955081
+    },
+    {
+      "replicate": 256,
+      "position_seed": 16571057226563503275,
+      "label_seed": 18248879638418113660,
+      "angle_seed": 3400041473434055349,
+      "amplitude_seed": 6795742518760389530,
+      "noise_seed": 4811878633292080510
+    },
+    {
+      "replicate": 257,
+      "position_seed": 18276021521131393948,
+      "label_seed": 8740156020002370970,
+      "angle_seed": 918989452236547022,
+      "amplitude_seed": 5734250033688032463,
+      "noise_seed": 7268068514515346364
+    },
+    {
+      "replicate": 258,
+      "position_seed": 15076943198448403716,
+      "label_seed": 8373439371654098283,
+      "angle_seed": 1111822214998478014,
+      "amplitude_seed": 4034342238213879931,
+      "noise_seed": 9730292119995047461
+    },
+    {
+      "replicate": 259,
+      "position_seed": 3797901415384604612,
+      "label_seed": 18038180785151493726,
+      "angle_seed": 15332390838591526195,
+      "amplitude_seed": 16583770902056053311,
+      "noise_seed": 11345997386766472281
+    },
+    {
+      "replicate": 260,
+      "position_seed": 12001573389557859497,
+      "label_seed": 1141030204265022178,
+      "angle_seed": 13554335059551451741,
+      "amplitude_seed": 4977387064207047353,
+      "noise_seed": 17568955332646641058
+    },
+    {
+      "replicate": 261,
+      "position_seed": 4871349595315012513,
+      "label_seed": 8106714041485060530,
+      "angle_seed": 8330325418631686526,
+      "amplitude_seed": 847146133472372942,
+      "noise_seed": 16046427743581386568
+    },
+    {
+      "replicate": 262,
+      "position_seed": 14278302681334697442,
+      "label_seed": 673992143516099000,
+      "angle_seed": 14925564419430042647,
+      "amplitude_seed": 3942817136072087320,
+      "noise_seed": 12072935289975999711
+    },
+    {
+      "replicate": 263,
+      "position_seed": 5723480819009697026,
+      "label_seed": 2232505081047225750,
+      "angle_seed": 6407633481283473133,
+      "amplitude_seed": 9308084664894608656,
+      "noise_seed": 11982092283944331827
+    },
+    {
+      "replicate": 264,
+      "position_seed": 7143452649479145843,
+      "label_seed": 7522335575116024457,
+      "angle_seed": 8639267959069439096,
+      "amplitude_seed": 10674130408184441374,
+      "noise_seed": 4482680909676006293
+    },
+    {
+      "replicate": 265,
+      "position_seed": 11054791723599043839,
+      "label_seed": 8342703377412261925,
+      "angle_seed": 7449003766472718401,
+      "amplitude_seed": 10570667728785678869,
+      "noise_seed": 9009838148690763743
+    },
+    {
+      "replicate": 266,
+      "position_seed": 9657211098759240432,
+      "label_seed": 8451252816019510003,
+      "angle_seed": 11364014763015153050,
+      "amplitude_seed": 18269099444484924872,
+      "noise_seed": 6348079215326666012
+    },
+    {
+      "replicate": 267,
+      "position_seed": 8919371894398184690,
+      "label_seed": 1843348360690300010,
+      "angle_seed": 13334100077862139824,
+      "amplitude_seed": 17430754724889964699,
+      "noise_seed": 11168244389847371555
+    },
+    {
+      "replicate": 268,
+      "position_seed": 13568076387934525007,
+      "label_seed": 5055543932545713462,
+      "angle_seed": 6347520161287569924,
+      "amplitude_seed": 1287866944118731232,
+      "noise_seed": 18382779576795787208
+    },
+    {
+      "replicate": 269,
+      "position_seed": 3249911641866459801,
+      "label_seed": 7797413916870645943,
+      "angle_seed": 13951792912879324325,
+      "amplitude_seed": 1822167669007800661,
+      "noise_seed": 13240320869862261843
+    },
+    {
+      "replicate": 270,
+      "position_seed": 9728926284406381609,
+      "label_seed": 3539100952121894527,
+      "angle_seed": 15832004032657709937,
+      "amplitude_seed": 2331473004138199102,
+      "noise_seed": 10926342850444511871
+    },
+    {
+      "replicate": 271,
+      "position_seed": 539044561121126937,
+      "label_seed": 3512151399775228726,
+      "angle_seed": 1975792308884096435,
+      "amplitude_seed": 8747579242192985118,
+      "noise_seed": 7455436935599727170
+    },
+    {
+      "replicate": 272,
+      "position_seed": 17352492353600107871,
+      "label_seed": 949633970626430424,
+      "angle_seed": 14465042408126724204,
+      "amplitude_seed": 15889420960430935796,
+      "noise_seed": 9163724716043351637
+    },
+    {
+      "replicate": 273,
+      "position_seed": 3756515591883098591,
+      "label_seed": 5629550090447582951,
+      "angle_seed": 16624283209901054627,
+      "amplitude_seed": 11831103597465736695,
+      "noise_seed": 3165241876554740124
+    },
+    {
+      "replicate": 274,
+      "position_seed": 754203182327929959,
+      "label_seed": 15530063271090209349,
+      "angle_seed": 7649474660588032001,
+      "amplitude_seed": 6178366933415505777,
+      "noise_seed": 1266109721175570820
+    },
+    {
+      "replicate": 275,
+      "position_seed": 6257423390051020861,
+      "label_seed": 9736926276297615479,
+      "angle_seed": 5065437213530483033,
+      "amplitude_seed": 4611800775607236285,
+      "noise_seed": 17680800650856951604
+    },
+    {
+      "replicate": 276,
+      "position_seed": 11245162982079532005,
+      "label_seed": 2748547121953390970,
+      "angle_seed": 15206772065183001753,
+      "amplitude_seed": 4212861493358192847,
+      "noise_seed": 10803726073287650260
+    },
+    {
+      "replicate": 277,
+      "position_seed": 14872210527375288944,
+      "label_seed": 12053917869426076350,
+      "angle_seed": 7593612524308460182,
+      "amplitude_seed": 2026663911564150683,
+      "noise_seed": 6158984824326013443
+    },
+    {
+      "replicate": 278,
+      "position_seed": 11776347912965417495,
+      "label_seed": 8705635935216577238,
+      "angle_seed": 11731822600262589402,
+      "amplitude_seed": 15771965803012458856,
+      "noise_seed": 14937093466119494077
+    },
+    {
+      "replicate": 279,
+      "position_seed": 18346683638375526958,
+      "label_seed": 18292970398244185268,
+      "angle_seed": 1334850004479291807,
+      "amplitude_seed": 2821930447738656362,
+      "noise_seed": 9391088515665060428
+    },
+    {
+      "replicate": 280,
+      "position_seed": 1411099261802984426,
+      "label_seed": 207450356686583961,
+      "angle_seed": 1111359466151316613,
+      "amplitude_seed": 6531349650838791195,
+      "noise_seed": 6333566984099286515
+    },
+    {
+      "replicate": 281,
+      "position_seed": 5946811567274136634,
+      "label_seed": 4607193534940749149,
+      "angle_seed": 17254220539529972102,
+      "amplitude_seed": 16198722129675485754,
+      "noise_seed": 2939117961507131518
+    },
+    {
+      "replicate": 282,
+      "position_seed": 4906523737865565801,
+      "label_seed": 10377868921048627976,
+      "angle_seed": 3009088623942898602,
+      "amplitude_seed": 6427531141427307957,
+      "noise_seed": 13717437794180093294
+    },
+    {
+      "replicate": 283,
+      "position_seed": 375532453619276092,
+      "label_seed": 13839076662052474456,
+      "angle_seed": 14758639459533447001,
+      "amplitude_seed": 18362085433598791246,
+      "noise_seed": 719627529975511900
+    },
+    {
+      "replicate": 284,
+      "position_seed": 14825491237805899660,
+      "label_seed": 18399419929517863495,
+      "angle_seed": 6966342728979242153,
+      "amplitude_seed": 11392419986805563203,
+      "noise_seed": 6709969249109215398
+    },
+    {
+      "replicate": 285,
+      "position_seed": 4070492760327246491,
+      "label_seed": 6064835425290919957,
+      "angle_seed": 10089877573559423621,
+      "amplitude_seed": 16666532772206308124,
+      "noise_seed": 13218872180929300077
+    },
+    {
+      "replicate": 286,
+      "position_seed": 15571752856168101445,
+      "label_seed": 9233774132337089601,
+      "angle_seed": 3813407592080958145,
+      "amplitude_seed": 4265411331128237278,
+      "noise_seed": 9856793588782374138
+    },
+    {
+      "replicate": 287,
+      "position_seed": 2697036967169020091,
+      "label_seed": 5056741749261094021,
+      "angle_seed": 705580877109895585,
+      "amplitude_seed": 1673070941629691121,
+      "noise_seed": 10747688228188329355
+    },
+    {
+      "replicate": 288,
+      "position_seed": 10752854577066242249,
+      "label_seed": 6042353919214708808,
+      "angle_seed": 4002623598118282764,
+      "amplitude_seed": 1404011134665672324,
+      "noise_seed": 14567593074191749458
+    },
+    {
+      "replicate": 289,
+      "position_seed": 11415662825038474122,
+      "label_seed": 15280966904761909549,
+      "angle_seed": 9951294624767474359,
+      "amplitude_seed": 17424903611345402441,
+      "noise_seed": 1974283686489608778
+    },
+    {
+      "replicate": 290,
+      "position_seed": 12161305234112362599,
+      "label_seed": 1566476194007911618,
+      "angle_seed": 11182505235378068186,
+      "amplitude_seed": 17952298008612016662,
+      "noise_seed": 5944548612523042060
+    },
+    {
+      "replicate": 291,
+      "position_seed": 17235071049549961626,
+      "label_seed": 2058201413008336630,
+      "angle_seed": 12520539884567344979,
+      "amplitude_seed": 392899308143086578,
+      "noise_seed": 15032185475732292391
+    },
+    {
+      "replicate": 292,
+      "position_seed": 7102014645518611775,
+      "label_seed": 12306592857071057119,
+      "angle_seed": 8692519943664775763,
+      "amplitude_seed": 3582376682047191459,
+      "noise_seed": 17128326853799482156
+    },
+    {
+      "replicate": 293,
+      "position_seed": 1200780172786190009,
+      "label_seed": 14763160708802896532,
+      "angle_seed": 2046417654964014037,
+      "amplitude_seed": 1850060242369363168,
+      "noise_seed": 5805112865732519083
+    },
+    {
+      "replicate": 294,
+      "position_seed": 10854232468893508766,
+      "label_seed": 15241226420064848711,
+      "angle_seed": 6668018647815274108,
+      "amplitude_seed": 5349163240835609849,
+      "noise_seed": 1126688324149311428
+    },
+    {
+      "replicate": 295,
+      "position_seed": 8110674960687092498,
+      "label_seed": 4651102901530048136,
+      "angle_seed": 3551430005112692104,
+      "amplitude_seed": 8559065080231791366,
+      "noise_seed": 7957786729276995678
+    },
+    {
+      "replicate": 296,
+      "position_seed": 14938024551922353594,
+      "label_seed": 4754489324740978303,
+      "angle_seed": 9792379309316597491,
+      "amplitude_seed": 11357468364216470041,
+      "noise_seed": 153143695149973921
+    },
+    {
+      "replicate": 297,
+      "position_seed": 9542880844106698686,
+      "label_seed": 1863806824343008849,
+      "angle_seed": 4890672365318298514,
+      "amplitude_seed": 11431616640672886368,
+      "noise_seed": 8962967449346842888
+    },
+    {
+      "replicate": 298,
+      "position_seed": 16551938470728637931,
+      "label_seed": 1537815668636903826,
+      "angle_seed": 6283765709485561733,
+      "amplitude_seed": 8264324972587191809,
+      "noise_seed": 5499460009538716248
+    },
+    {
+      "replicate": 299,
+      "position_seed": 16670918347253173511,
+      "label_seed": 5091762473071473486,
+      "angle_seed": 2602565837630189702,
+      "amplitude_seed": 2529743833637984042,
+      "noise_seed": 8995878305308807776
+    },
+    {
+      "replicate": 300,
+      "position_seed": 9274442459370313729,
+      "label_seed": 18030584711179377381,
+      "angle_seed": 14429963296564965288,
+      "amplitude_seed": 14427430352859125481,
+      "noise_seed": 12972856694158797365
+    },
+    {
+      "replicate": 301,
+      "position_seed": 6739022658910174842,
+      "label_seed": 5872441256333987820,
+      "angle_seed": 11160522408158169839,
+      "amplitude_seed": 5689313538679075663,
+      "noise_seed": 9961422038059843965
+    },
+    {
+      "replicate": 302,
+      "position_seed": 10727873308664085898,
+      "label_seed": 5911051528130661415,
+      "angle_seed": 12292488557145586201,
+      "amplitude_seed": 10206691470187022332,
+      "noise_seed": 2171891115524368862
+    },
+    {
+      "replicate": 303,
+      "position_seed": 16087882906599586013,
+      "label_seed": 12818955806295109675,
+      "angle_seed": 12681314140053324428,
+      "amplitude_seed": 6711680113062195429,
+      "noise_seed": 9440721293189856164
+    },
+    {
+      "replicate": 304,
+      "position_seed": 6018450032496612751,
+      "label_seed": 9944062756808936378,
+      "angle_seed": 16644309758147745376,
+      "amplitude_seed": 15857444436618311211,
+      "noise_seed": 10929761810778402981
+    },
+    {
+      "replicate": 305,
+      "position_seed": 11426874422069474329,
+      "label_seed": 3025571929197937645,
+      "angle_seed": 14308720874855633858,
+      "amplitude_seed": 17503995212494593321,
+      "noise_seed": 9113050881456953107
+    },
+    {
+      "replicate": 306,
+      "position_seed": 12780876307011659896,
+      "label_seed": 292702874591728239,
+      "angle_seed": 7842086993575199327,
+      "amplitude_seed": 9742074516180781439,
+      "noise_seed": 13425998882850696884
+    },
+    {
+      "replicate": 307,
+      "position_seed": 15856077247141200858,
+      "label_seed": 8737271679372257365,
+      "angle_seed": 2970857512382166710,
+      "amplitude_seed": 275405596066676520,
+      "noise_seed": 10543794982592969471
+    },
+    {
+      "replicate": 308,
+      "position_seed": 4917757947309773103,
+      "label_seed": 3511563696942413349,
+      "angle_seed": 586923426665705995,
+      "amplitude_seed": 13821851920361737011,
+      "noise_seed": 10495215730223782396
+    },
+    {
+      "replicate": 309,
+      "position_seed": 18365537593698961714,
+      "label_seed": 10296486737643828221,
+      "angle_seed": 17925693744894636549,
+      "amplitude_seed": 7398767374268049378,
+      "noise_seed": 11504327575344027684
+    },
+    {
+      "replicate": 310,
+      "position_seed": 8269705451746904770,
+      "label_seed": 4716978834710591389,
+      "angle_seed": 10213974512641012607,
+      "amplitude_seed": 8780688884788138180,
+      "noise_seed": 1635132229616016851
+    },
+    {
+      "replicate": 311,
+      "position_seed": 15894912634982067902,
+      "label_seed": 7804731458255216759,
+      "angle_seed": 9320635587660937248,
+      "amplitude_seed": 12861374286498995244,
+      "noise_seed": 912575325717529226
+    },
+    {
+      "replicate": 312,
+      "position_seed": 11291240312290604569,
+      "label_seed": 840418247382598486,
+      "angle_seed": 5773342288584571392,
+      "amplitude_seed": 6274458598105636493,
+      "noise_seed": 5046251964077271738
+    },
+    {
+      "replicate": 313,
+      "position_seed": 13585080877587709157,
+      "label_seed": 1270173808740983257,
+      "angle_seed": 2381125642088151419,
+      "amplitude_seed": 1181992039920654533,
+      "noise_seed": 16770341114382353334
+    },
+    {
+      "replicate": 314,
+      "position_seed": 3252095610524364340,
+      "label_seed": 2369580058597560013,
+      "angle_seed": 13435347306270596668,
+      "amplitude_seed": 12206515345109860123,
+      "noise_seed": 17542661926311600652
+    },
+    {
+      "replicate": 315,
+      "position_seed": 2839802139704949570,
+      "label_seed": 17863838636472081112,
+      "angle_seed": 1365381711111653942,
+      "amplitude_seed": 5911575231213979600,
+      "noise_seed": 17856514611190769967
+    },
+    {
+      "replicate": 316,
+      "position_seed": 1107209285422006728,
+      "label_seed": 4152317085004284838,
+      "angle_seed": 1586310757462456500,
+      "amplitude_seed": 3389222269487300763,
+      "noise_seed": 408624737573646521
+    },
+    {
+      "replicate": 317,
+      "position_seed": 18188627957624144088,
+      "label_seed": 14713429450962180900,
+      "angle_seed": 8884076069963675373,
+      "amplitude_seed": 3277055553043361053,
+      "noise_seed": 11478527851700833016
+    },
+    {
+      "replicate": 318,
+      "position_seed": 9303992714255039685,
+      "label_seed": 1965071757502894861,
+      "angle_seed": 3671011262393540840,
+      "amplitude_seed": 9713953318555129037,
+      "noise_seed": 6391794840411259463
+    },
+    {
+      "replicate": 319,
+      "position_seed": 3307313047086044585,
+      "label_seed": 11602286383072759560,
+      "angle_seed": 2997180408725216451,
+      "amplitude_seed": 8395187781683046973,
+      "noise_seed": 11333834397387018135
+    },
+    {
+      "replicate": 320,
+      "position_seed": 9119584405387107497,
+      "label_seed": 4784324352613956391,
+      "angle_seed": 5171005913357550331,
+      "amplitude_seed": 2238020747101387231,
+      "noise_seed": 15747949172698655320
+    },
+    {
+      "replicate": 321,
+      "position_seed": 7113776292976175010,
+      "label_seed": 14587607496998289964,
+      "angle_seed": 6781174324505914419,
+      "amplitude_seed": 10559186995164852812,
+      "noise_seed": 474108953042562017
+    },
+    {
+      "replicate": 322,
+      "position_seed": 3624875733686728627,
+      "label_seed": 13979603851219936720,
+      "angle_seed": 8843022467838822116,
+      "amplitude_seed": 12596380476991758767,
+      "noise_seed": 4994503498838750410
+    },
+    {
+      "replicate": 323,
+      "position_seed": 5004662894646667538,
+      "label_seed": 2845388043485311888,
+      "angle_seed": 9366105679238338388,
+      "amplitude_seed": 1533185903617418466,
+      "noise_seed": 14094967006559685256
+    },
+    {
+      "replicate": 324,
+      "position_seed": 15941546145261785927,
+      "label_seed": 15607846514325233175,
+      "angle_seed": 3993320827166014145,
+      "amplitude_seed": 3600860334818317385,
+      "noise_seed": 2138319502074227737
+    },
+    {
+      "replicate": 325,
+      "position_seed": 8992939933197465653,
+      "label_seed": 11220818830738159234,
+      "angle_seed": 11764802405357233572,
+      "amplitude_seed": 15635304007505739852,
+      "noise_seed": 12645656865330129157
+    },
+    {
+      "replicate": 326,
+      "position_seed": 16165579350900919906,
+      "label_seed": 8364004431553436806,
+      "angle_seed": 15573565517605510149,
+      "amplitude_seed": 1782565272434678084,
+      "noise_seed": 15845056200957296573
+    },
+    {
+      "replicate": 327,
+      "position_seed": 8022512585751283236,
+      "label_seed": 16592320048705174926,
+      "angle_seed": 17114174912294969329,
+      "amplitude_seed": 16640857511521645339,
+      "noise_seed": 10043010793362565303
+    },
+    {
+      "replicate": 328,
+      "position_seed": 4325302801270873287,
+      "label_seed": 5377751621821036334,
+      "angle_seed": 9983542717764039911,
+      "amplitude_seed": 15221854697322108687,
+      "noise_seed": 6016540969197040918
+    },
+    {
+      "replicate": 329,
+      "position_seed": 2795778810217729280,
+      "label_seed": 5654267639961154811,
+      "angle_seed": 9907205337464623236,
+      "amplitude_seed": 6556577566660900515,
+      "noise_seed": 12349986870532176740
+    },
+    {
+      "replicate": 330,
+      "position_seed": 16274436048628496175,
+      "label_seed": 8968539522736042322,
+      "angle_seed": 14192976091314732383,
+      "amplitude_seed": 2047128601539044727,
+      "noise_seed": 14544624079853843157
+    },
+    {
+      "replicate": 331,
+      "position_seed": 3448138794199239704,
+      "label_seed": 2027235179677875500,
+      "angle_seed": 10401967723197332935,
+      "amplitude_seed": 8692826359499543012,
+      "noise_seed": 9473621011830911645
+    },
+    {
+      "replicate": 332,
+      "position_seed": 6244771082687158091,
+      "label_seed": 3682171537114678152,
+      "angle_seed": 12651623960527673911,
+      "amplitude_seed": 13258812096848884754,
+      "noise_seed": 6905748297603981026
+    },
+    {
+      "replicate": 333,
+      "position_seed": 9525437848222690663,
+      "label_seed": 13503146682050388946,
+      "angle_seed": 17556241976049767162,
+      "amplitude_seed": 16223992193002503845,
+      "noise_seed": 12865026402823567110
+    },
+    {
+      "replicate": 334,
+      "position_seed": 5605597239862095579,
+      "label_seed": 7755211663379299042,
+      "angle_seed": 3994378305036867258,
+      "amplitude_seed": 10017352754272051152,
+      "noise_seed": 4189174900308466569
+    },
+    {
+      "replicate": 335,
+      "position_seed": 18203281472461268341,
+      "label_seed": 10965849209343144934,
+      "angle_seed": 6927416861556109010,
+      "amplitude_seed": 4527662391870963046,
+      "noise_seed": 15845294390751388717
+    },
+    {
+      "replicate": 336,
+      "position_seed": 4579332599501474610,
+      "label_seed": 4984400102440120496,
+      "angle_seed": 3407040832598225341,
+      "amplitude_seed": 2314388948034272566,
+      "noise_seed": 13207439311021602831
+    },
+    {
+      "replicate": 337,
+      "position_seed": 2038627361680256829,
+      "label_seed": 8392270947971635614,
+      "angle_seed": 6837585533379999929,
+      "amplitude_seed": 15786051949108004298,
+      "noise_seed": 6642819338668042522
+    },
+    {
+      "replicate": 338,
+      "position_seed": 15267842950138698511,
+      "label_seed": 2869245287840418548,
+      "angle_seed": 12623160408200309909,
+      "amplitude_seed": 11304357367409500743,
+      "noise_seed": 3104066499047444682
+    },
+    {
+      "replicate": 339,
+      "position_seed": 5064427927755240064,
+      "label_seed": 10991199558893913320,
+      "angle_seed": 922357376380423635,
+      "amplitude_seed": 3256127775132602605,
+      "noise_seed": 8832697374014839281
+    },
+    {
+      "replicate": 340,
+      "position_seed": 3569887071328495779,
+      "label_seed": 2323604109071003330,
+      "angle_seed": 10626571009883725298,
+      "amplitude_seed": 18137788089767040970,
+      "noise_seed": 549608715034066777
+    },
+    {
+      "replicate": 341,
+      "position_seed": 834755940139595799,
+      "label_seed": 3681747556783877576,
+      "angle_seed": 10147157453508579768,
+      "amplitude_seed": 3287865688719885243,
+      "noise_seed": 9901129576277465743
+    },
+    {
+      "replicate": 342,
+      "position_seed": 14604093316875838288,
+      "label_seed": 8507257250411446888,
+      "angle_seed": 6423448127068447767,
+      "amplitude_seed": 844249137728706187,
+      "noise_seed": 11278501668965937644
+    },
+    {
+      "replicate": 343,
+      "position_seed": 17561950845316981045,
+      "label_seed": 12127283632830895693,
+      "angle_seed": 12056470633856732070,
+      "amplitude_seed": 2349108163339923334,
+      "noise_seed": 4398385650031445069
+    },
+    {
+      "replicate": 344,
+      "position_seed": 5771524710384400235,
+      "label_seed": 4445494537939596700,
+      "angle_seed": 1910246671541940044,
+      "amplitude_seed": 9969495329196976003,
+      "noise_seed": 11681120577702986337
+    },
+    {
+      "replicate": 345,
+      "position_seed": 1314696316401329268,
+      "label_seed": 15024667465785638095,
+      "angle_seed": 12235361976760377979,
+      "amplitude_seed": 17123124581847779520,
+      "noise_seed": 15203589164353570013
+    },
+    {
+      "replicate": 346,
+      "position_seed": 5357041531069410025,
+      "label_seed": 14901117098661851370,
+      "angle_seed": 12227231445774868879,
+      "amplitude_seed": 17838631728009626064,
+      "noise_seed": 357964635307285301
+    },
+    {
+      "replicate": 347,
+      "position_seed": 4785878297862518160,
+      "label_seed": 15161518895818403947,
+      "angle_seed": 13186158794179309236,
+      "amplitude_seed": 10732244717707920897,
+      "noise_seed": 7787221368909692824
+    },
+    {
+      "replicate": 348,
+      "position_seed": 6817945209143296299,
+      "label_seed": 11696562116080267012,
+      "angle_seed": 17238802074741564850,
+      "amplitude_seed": 1051095527840883815,
+      "noise_seed": 1319082704832357451
+    },
+    {
+      "replicate": 349,
+      "position_seed": 518814002612410724,
+      "label_seed": 18292184207167938509,
+      "angle_seed": 1893610595564510496,
+      "amplitude_seed": 12381173848963214805,
+      "noise_seed": 13107128994277884878
+    },
+    {
+      "replicate": 350,
+      "position_seed": 784098914850210435,
+      "label_seed": 14717128743975836349,
+      "angle_seed": 14094586624944056783,
+      "amplitude_seed": 1077126804548320460,
+      "noise_seed": 15664291742441001295
+    },
+    {
+      "replicate": 351,
+      "position_seed": 17551690949013665198,
+      "label_seed": 2710271920606298584,
+      "angle_seed": 12948671155133064746,
+      "amplitude_seed": 12372033192548484700,
+      "noise_seed": 16690846516279575983
+    },
+    {
+      "replicate": 352,
+      "position_seed": 16999620688570220077,
+      "label_seed": 13447486657588600551,
+      "angle_seed": 12911649143976018703,
+      "amplitude_seed": 9758492398635920827,
+      "noise_seed": 3941123329618541561
+    },
+    {
+      "replicate": 353,
+      "position_seed": 8576974510024417097,
+      "label_seed": 12816643507959876877,
+      "angle_seed": 4690232426000502412,
+      "amplitude_seed": 3016566971230924979,
+      "noise_seed": 8109930648680690743
+    },
+    {
+      "replicate": 354,
+      "position_seed": 17340459935604200080,
+      "label_seed": 5045481988972429219,
+      "angle_seed": 16023933850498053904,
+      "amplitude_seed": 6950750508204835075,
+      "noise_seed": 7724393571680697130
+    },
+    {
+      "replicate": 355,
+      "position_seed": 6734947107122824411,
+      "label_seed": 5586282069555125891,
+      "angle_seed": 15957038131837466801,
+      "amplitude_seed": 4879445009760085441,
+      "noise_seed": 5748029032876962868
+    },
+    {
+      "replicate": 356,
+      "position_seed": 5102295676815922172,
+      "label_seed": 4224694799251502010,
+      "angle_seed": 10508777241295188959,
+      "amplitude_seed": 15346941967412958366,
+      "noise_seed": 14915341910612212909
+    },
+    {
+      "replicate": 357,
+      "position_seed": 15886866076588925647,
+      "label_seed": 5786979251608875342,
+      "angle_seed": 6264653037494029583,
+      "amplitude_seed": 11202961164491095536,
+      "noise_seed": 5362401052663440060
+    },
+    {
+      "replicate": 358,
+      "position_seed": 879223604752500334,
+      "label_seed": 39321829027470336,
+      "angle_seed": 5170274583906990979,
+      "amplitude_seed": 8300618251074342919,
+      "noise_seed": 13850398873198194473
+    },
+    {
+      "replicate": 359,
+      "position_seed": 11464026092484361705,
+      "label_seed": 344385619261046079,
+      "angle_seed": 9773498770100977305,
+      "amplitude_seed": 7962259735213298801,
+      "noise_seed": 7121997113201309716
+    },
+    {
+      "replicate": 360,
+      "position_seed": 14484861114555997479,
+      "label_seed": 5817719473338789389,
+      "angle_seed": 9975066242825081949,
+      "amplitude_seed": 16150133352163301126,
+      "noise_seed": 5871491631758163075
+    },
+    {
+      "replicate": 361,
+      "position_seed": 9438245841802413498,
+      "label_seed": 4199238441278175836,
+      "angle_seed": 16500740900685519505,
+      "amplitude_seed": 11649901576103233876,
+      "noise_seed": 11417352654142053846
+    },
+    {
+      "replicate": 362,
+      "position_seed": 8954292549045516589,
+      "label_seed": 6429704477913769797,
+      "angle_seed": 17761978057992345340,
+      "amplitude_seed": 16478810142126483974,
+      "noise_seed": 2991399186649158059
+    },
+    {
+      "replicate": 363,
+      "position_seed": 2863037069233006596,
+      "label_seed": 9906267382863327525,
+      "angle_seed": 6975830058148925292,
+      "amplitude_seed": 5550661281374089607,
+      "noise_seed": 6874470468067966833
+    },
+    {
+      "replicate": 364,
+      "position_seed": 16510127337049511421,
+      "label_seed": 4728783871535215257,
+      "angle_seed": 1394577087710774171,
+      "amplitude_seed": 13301490552705089217,
+      "noise_seed": 3165458810499664953
+    },
+    {
+      "replicate": 365,
+      "position_seed": 5782880744224745379,
+      "label_seed": 4401987164990584080,
+      "angle_seed": 14057258454083021529,
+      "amplitude_seed": 13368767019761325659,
+      "noise_seed": 3853047837789650669
+    },
+    {
+      "replicate": 366,
+      "position_seed": 14604145814970974976,
+      "label_seed": 13100567836584512691,
+      "angle_seed": 590654567976458547,
+      "amplitude_seed": 2865987161608269937,
+      "noise_seed": 993979733323096862
+    },
+    {
+      "replicate": 367,
+      "position_seed": 4891570618381445695,
+      "label_seed": 3447351115940061632,
+      "angle_seed": 17846239804022140450,
+      "amplitude_seed": 94818421201516865,
+      "noise_seed": 6521215893197438039
+    },
+    {
+      "replicate": 368,
+      "position_seed": 17899164298021984670,
+      "label_seed": 31212125134323853,
+      "angle_seed": 9397805592165038138,
+      "amplitude_seed": 3247656057891181051,
+      "noise_seed": 9661571806917649120
+    },
+    {
+      "replicate": 369,
+      "position_seed": 8472623392014038380,
+      "label_seed": 7677629474474853303,
+      "angle_seed": 3180850643216746487,
+      "amplitude_seed": 13172705516410573712,
+      "noise_seed": 13252339196063215427
+    },
+    {
+      "replicate": 370,
+      "position_seed": 9267869473788770696,
+      "label_seed": 9169301986717283762,
+      "angle_seed": 17286556125087437208,
+      "amplitude_seed": 6649393073833720982,
+      "noise_seed": 7798481838184598048
+    },
+    {
+      "replicate": 371,
+      "position_seed": 16296594333912688906,
+      "label_seed": 3120125407877030481,
+      "angle_seed": 430372632083089743,
+      "amplitude_seed": 17891250518810593700,
+      "noise_seed": 15419335571558240135
+    },
+    {
+      "replicate": 372,
+      "position_seed": 2649598706626862601,
+      "label_seed": 9305662199180516228,
+      "angle_seed": 18390386222666091054,
+      "amplitude_seed": 13395862883606931288,
+      "noise_seed": 262741756121882976
+    },
+    {
+      "replicate": 373,
+      "position_seed": 7396800255341017772,
+      "label_seed": 17405764775613856160,
+      "angle_seed": 4180252766917765631,
+      "amplitude_seed": 1582204261091950190,
+      "noise_seed": 10690161528035712458
+    },
+    {
+      "replicate": 374,
+      "position_seed": 15303273738431539237,
+      "label_seed": 12840767786961325237,
+      "angle_seed": 17649418057949230105,
+      "amplitude_seed": 12082852665744121406,
+      "noise_seed": 5843774867585428732
+    },
+    {
+      "replicate": 375,
+      "position_seed": 8450835946221689581,
+      "label_seed": 11905054500309861776,
+      "angle_seed": 6202885739606369543,
+      "amplitude_seed": 3110379704149133934,
+      "noise_seed": 10811176841647921373
+    },
+    {
+      "replicate": 376,
+      "position_seed": 10438973829500915264,
+      "label_seed": 7234282355579020563,
+      "angle_seed": 2335264197211509967,
+      "amplitude_seed": 4892330157932396319,
+      "noise_seed": 4725718330431571082
+    },
+    {
+      "replicate": 377,
+      "position_seed": 14528929691068768350,
+      "label_seed": 14679349521577191751,
+      "angle_seed": 593357848865816578,
+      "amplitude_seed": 3318372050819549923,
+      "noise_seed": 8316134783540932787
+    },
+    {
+      "replicate": 378,
+      "position_seed": 10629948494598313685,
+      "label_seed": 15880123715510498046,
+      "angle_seed": 6513037185440033763,
+      "amplitude_seed": 3146181808042211794,
+      "noise_seed": 11255270372624315041
+    },
+    {
+      "replicate": 379,
+      "position_seed": 8102880244816884108,
+      "label_seed": 13654054110670220371,
+      "angle_seed": 9429475242442916550,
+      "amplitude_seed": 4513067760972489453,
+      "noise_seed": 10242530054436486002
+    },
+    {
+      "replicate": 380,
+      "position_seed": 17017577477329931995,
+      "label_seed": 978571895471095469,
+      "angle_seed": 16331449837816804712,
+      "amplitude_seed": 13148885665135065232,
+      "noise_seed": 2080180366844174459
+    },
+    {
+      "replicate": 381,
+      "position_seed": 6733324979865541052,
+      "label_seed": 8029852551361556719,
+      "angle_seed": 18292549165281481881,
+      "amplitude_seed": 304658651984642855,
+      "noise_seed": 6999952066142441273
+    },
+    {
+      "replicate": 382,
+      "position_seed": 2222040110264657474,
+      "label_seed": 10450194776394227147,
+      "angle_seed": 15388466150461668349,
+      "amplitude_seed": 4617610298039622628,
+      "noise_seed": 6447931272123174535
+    },
+    {
+      "replicate": 383,
+      "position_seed": 12324077455090760713,
+      "label_seed": 2481891293796823302,
+      "angle_seed": 10268941617210555062,
+      "amplitude_seed": 1072454616360731010,
+      "noise_seed": 17328711974880997113
+    },
+    {
+      "replicate": 384,
+      "position_seed": 6412818122638571709,
+      "label_seed": 10005668744236214229,
+      "angle_seed": 12120278907381217474,
+      "amplitude_seed": 6978572281497478267,
+      "noise_seed": 6841848226706277979
+    },
+    {
+      "replicate": 385,
+      "position_seed": 12854220604416256587,
+      "label_seed": 8430358382009002571,
+      "angle_seed": 6014136817000435148,
+      "amplitude_seed": 970412019315248495,
+      "noise_seed": 4336737573004687116
+    },
+    {
+      "replicate": 386,
+      "position_seed": 15305572071378520713,
+      "label_seed": 16847651829765134702,
+      "angle_seed": 7217094437463421896,
+      "amplitude_seed": 11948085422536455725,
+      "noise_seed": 8435121102893681073
+    },
+    {
+      "replicate": 387,
+      "position_seed": 10834591188304397794,
+      "label_seed": 12579616166573270142,
+      "angle_seed": 3081736105213010766,
+      "amplitude_seed": 15632918235542271507,
+      "noise_seed": 106709078755160357
+    },
+    {
+      "replicate": 388,
+      "position_seed": 11528225953725380276,
+      "label_seed": 12326576384542207809,
+      "angle_seed": 18311895620163424170,
+      "amplitude_seed": 13839206897267624526,
+      "noise_seed": 11294938323587392103
+    },
+    {
+      "replicate": 389,
+      "position_seed": 6110371654905518089,
+      "label_seed": 15903241559904139397,
+      "angle_seed": 9028082073818238930,
+      "amplitude_seed": 16066770265506178361,
+      "noise_seed": 16837706261742912561
+    },
+    {
+      "replicate": 390,
+      "position_seed": 2589333288743892690,
+      "label_seed": 13247744175617140872,
+      "angle_seed": 10975020466918328642,
+      "amplitude_seed": 5280577474495244928,
+      "noise_seed": 15885801508726046841
+    },
+    {
+      "replicate": 391,
+      "position_seed": 2415854981006142861,
+      "label_seed": 15210672472610040705,
+      "angle_seed": 2444612209018074437,
+      "amplitude_seed": 1248482260588677322,
+      "noise_seed": 1653849775270419022
+    },
+    {
+      "replicate": 392,
+      "position_seed": 9852399597575351782,
+      "label_seed": 2304284220970663456,
+      "angle_seed": 6234504258512751141,
+      "amplitude_seed": 12724626664971303061,
+      "noise_seed": 13173195148189948801
+    },
+    {
+      "replicate": 393,
+      "position_seed": 16877177890749811633,
+      "label_seed": 15282860349528105660,
+      "angle_seed": 10292705759250208357,
+      "amplitude_seed": 16652209816513606203,
+      "noise_seed": 4304392259304249277
+    },
+    {
+      "replicate": 394,
+      "position_seed": 10807915956818402471,
+      "label_seed": 14212062395575459695,
+      "angle_seed": 7215004844948525140,
+      "amplitude_seed": 13658548947481051214,
+      "noise_seed": 44765201607306749
+    },
+    {
+      "replicate": 395,
+      "position_seed": 16549971073848641369,
+      "label_seed": 3756318115110822548,
+      "angle_seed": 4897418958095446873,
+      "amplitude_seed": 9116859144366069224,
+      "noise_seed": 17147930524648584996
+    },
+    {
+      "replicate": 396,
+      "position_seed": 13219334004373228432,
+      "label_seed": 10862118951362464377,
+      "angle_seed": 7393860492979909281,
+      "amplitude_seed": 17002653253776231606,
+      "noise_seed": 9044171620627594478
+    },
+    {
+      "replicate": 397,
+      "position_seed": 2236191679800147056,
+      "label_seed": 9458419344124597838,
+      "angle_seed": 17206316632263667662,
+      "amplitude_seed": 7852659230727809388,
+      "noise_seed": 11890301907776168267
+    },
+    {
+      "replicate": 398,
+      "position_seed": 9188425564126143236,
+      "label_seed": 2601560949326028946,
+      "angle_seed": 8319928246819465691,
+      "amplitude_seed": 753911538607848984,
+      "noise_seed": 2219781706395091781
+    },
+    {
+      "replicate": 399,
+      "position_seed": 2440312932694476234,
+      "label_seed": 10027982641047706401,
+      "angle_seed": 7899844330862701582,
+      "amplitude_seed": 4294555123254621019,
+      "noise_seed": 11413000364262051556
+    },
+    {
+      "replicate": 400,
+      "position_seed": 16586848001968989904,
+      "label_seed": 11938102997879614703,
+      "angle_seed": 10780386694320453656,
+      "amplitude_seed": 8362997299198607900,
+      "noise_seed": 9706963599671814410
+    },
+    {
+      "replicate": 401,
+      "position_seed": 8777793295864947255,
+      "label_seed": 2352036489047308551,
+      "angle_seed": 3945841692693892629,
+      "amplitude_seed": 17657153513196283934,
+      "noise_seed": 15599830050683634991
+    },
+    {
+      "replicate": 402,
+      "position_seed": 12128972100057306385,
+      "label_seed": 3914125407671748254,
+      "angle_seed": 17509261462266144559,
+      "amplitude_seed": 11942674082711963339,
+      "noise_seed": 10040060480471853337
+    },
+    {
+      "replicate": 403,
+      "position_seed": 14090517661458876054,
+      "label_seed": 3799567069769595580,
+      "angle_seed": 11162982603004204380,
+      "amplitude_seed": 15898346139390993069,
+      "noise_seed": 4537451937468726185
+    },
+    {
+      "replicate": 404,
+      "position_seed": 7930405922114842816,
+      "label_seed": 3945493319269886587,
+      "angle_seed": 4288233976699335696,
+      "amplitude_seed": 15848604913569815591,
+      "noise_seed": 7061037529248557363
+    },
+    {
+      "replicate": 405,
+      "position_seed": 2842578667477212344,
+      "label_seed": 13232261530745269429,
+      "angle_seed": 6039709320347833395,
+      "amplitude_seed": 7555687528168884556,
+      "noise_seed": 9015484382730606097
+    },
+    {
+      "replicate": 406,
+      "position_seed": 9740191381483204925,
+      "label_seed": 17526018611096953082,
+      "angle_seed": 3645343584275977812,
+      "amplitude_seed": 1212976119823003319,
+      "noise_seed": 14626744103139120025
+    },
+    {
+      "replicate": 407,
+      "position_seed": 6881561762502378845,
+      "label_seed": 18320788888215112822,
+      "angle_seed": 13418003714727378231,
+      "amplitude_seed": 420573873679725887,
+      "noise_seed": 14320973358447830794
+    },
+    {
+      "replicate": 408,
+      "position_seed": 4743300392527818556,
+      "label_seed": 7390344145912987654,
+      "angle_seed": 10535253463288765367,
+      "amplitude_seed": 2574412175486240161,
+      "noise_seed": 17613005628097206080
+    },
+    {
+      "replicate": 409,
+      "position_seed": 10661476933639112539,
+      "label_seed": 158844421362355334,
+      "angle_seed": 5973208961480852509,
+      "amplitude_seed": 15567434437541886296,
+      "noise_seed": 10337327023894989996
+    },
+    {
+      "replicate": 410,
+      "position_seed": 17794806979015609507,
+      "label_seed": 11104816216200218006,
+      "angle_seed": 6155159962207346203,
+      "amplitude_seed": 10362656928724914488,
+      "noise_seed": 16278005711005276595
+    },
+    {
+      "replicate": 411,
+      "position_seed": 2012589155596540644,
+      "label_seed": 3910515693739221658,
+      "angle_seed": 14494669634441192231,
+      "amplitude_seed": 2304449604723232569,
+      "noise_seed": 15719032282275354400
+    },
+    {
+      "replicate": 412,
+      "position_seed": 13714965092613154235,
+      "label_seed": 2568451236584988684,
+      "angle_seed": 12403031625965878409,
+      "amplitude_seed": 14436645404837266546,
+      "noise_seed": 2162874937055346795
+    },
+    {
+      "replicate": 413,
+      "position_seed": 4614723659610635930,
+      "label_seed": 2842174807189108420,
+      "angle_seed": 868267712519205796,
+      "amplitude_seed": 9643158400818615200,
+      "noise_seed": 2032879264852869763
+    },
+    {
+      "replicate": 414,
+      "position_seed": 18199744794677301627,
+      "label_seed": 8449805410372262297,
+      "angle_seed": 15614938212579628052,
+      "amplitude_seed": 8175328795941437309,
+      "noise_seed": 737415406647252778
+    },
+    {
+      "replicate": 415,
+      "position_seed": 1261832075509475353,
+      "label_seed": 14719959650634934725,
+      "angle_seed": 13354123605397206318,
+      "amplitude_seed": 13971980736008780311,
+      "noise_seed": 17028470715077646939
+    },
+    {
+      "replicate": 416,
+      "position_seed": 16967054846413308517,
+      "label_seed": 7006518115905168600,
+      "angle_seed": 3931891394805861875,
+      "amplitude_seed": 8916683157333990623,
+      "noise_seed": 16654290190029952569
+    },
+    {
+      "replicate": 417,
+      "position_seed": 7879551496025478308,
+      "label_seed": 12830807620370915096,
+      "angle_seed": 8280859218848568860,
+      "amplitude_seed": 10946674651556803125,
+      "noise_seed": 1737458581461587064
+    },
+    {
+      "replicate": 418,
+      "position_seed": 18054658420680077133,
+      "label_seed": 2896159707904485423,
+      "angle_seed": 6672008546799204304,
+      "amplitude_seed": 14263915473380049286,
+      "noise_seed": 17916837138332198246
+    },
+    {
+      "replicate": 419,
+      "position_seed": 10603442138912161063,
+      "label_seed": 4087575947192353345,
+      "angle_seed": 13408686361928662953,
+      "amplitude_seed": 9535866792096227819,
+      "noise_seed": 11979309078924631298
+    },
+    {
+      "replicate": 420,
+      "position_seed": 17096514034733036099,
+      "label_seed": 1382674477068763560,
+      "angle_seed": 7846294530949371867,
+      "amplitude_seed": 15585988295151086871,
+      "noise_seed": 631035065337012214
+    },
+    {
+      "replicate": 421,
+      "position_seed": 12106288424097815175,
+      "label_seed": 13462410448750786307,
+      "angle_seed": 3343451879634988373,
+      "amplitude_seed": 8361394735357718525,
+      "noise_seed": 13611111934632919329
+    },
+    {
+      "replicate": 422,
+      "position_seed": 16257729371744886053,
+      "label_seed": 12102152160865915325,
+      "angle_seed": 15336984515656007590,
+      "amplitude_seed": 8436855730262860911,
+      "noise_seed": 11633295551427999260
+    },
+    {
+      "replicate": 423,
+      "position_seed": 5411185064931921623,
+      "label_seed": 15157553530181409573,
+      "angle_seed": 12837312136910703247,
+      "amplitude_seed": 15452986360287343041,
+      "noise_seed": 8551664100970894312
+    },
+    {
+      "replicate": 424,
+      "position_seed": 8161448589397987196,
+      "label_seed": 14805840334107398327,
+      "angle_seed": 9892108510578428762,
+      "amplitude_seed": 557320524381988802,
+      "noise_seed": 12700745017192456476
+    },
+    {
+      "replicate": 425,
+      "position_seed": 17543878298545647563,
+      "label_seed": 13139660751714914462,
+      "angle_seed": 13850681422785228558,
+      "amplitude_seed": 16046891032934624139,
+      "noise_seed": 4817431988275985063
+    },
+    {
+      "replicate": 426,
+      "position_seed": 10781157086174214882,
+      "label_seed": 3223546521251521141,
+      "angle_seed": 17652233973509178204,
+      "amplitude_seed": 15284534947839004357,
+      "noise_seed": 14629649025738235872
+    },
+    {
+      "replicate": 427,
+      "position_seed": 7253126971598167952,
+      "label_seed": 18174815159900760679,
+      "angle_seed": 6711850143694155839,
+      "amplitude_seed": 16069687269557539779,
+      "noise_seed": 16036855977686451777
+    },
+    {
+      "replicate": 428,
+      "position_seed": 6302127300021937463,
+      "label_seed": 16646303770310568379,
+      "angle_seed": 952095058149481706,
+      "amplitude_seed": 3943046865643139960,
+      "noise_seed": 12658255782190173025
+    },
+    {
+      "replicate": 429,
+      "position_seed": 2278744566516122811,
+      "label_seed": 4894114705891019311,
+      "angle_seed": 253858309844207822,
+      "amplitude_seed": 10237803364711080113,
+      "noise_seed": 11923996573894075525
+    },
+    {
+      "replicate": 430,
+      "position_seed": 4108621428066675145,
+      "label_seed": 3528916176860767917,
+      "angle_seed": 1822234224512399684,
+      "amplitude_seed": 4021468236023385046,
+      "noise_seed": 12859924061334988287
+    },
+    {
+      "replicate": 431,
+      "position_seed": 13877893184361076416,
+      "label_seed": 2308131330002462461,
+      "angle_seed": 15043280965592155659,
+      "amplitude_seed": 5616357399263593252,
+      "noise_seed": 17849535263671058549
+    },
+    {
+      "replicate": 432,
+      "position_seed": 1593670785445021533,
+      "label_seed": 4507111698302164350,
+      "angle_seed": 16324699314925414951,
+      "amplitude_seed": 13199426763438394646,
+      "noise_seed": 5711673945132355969
+    },
+    {
+      "replicate": 433,
+      "position_seed": 11387960962148674822,
+      "label_seed": 4005404456750508410,
+      "angle_seed": 7567406877151697423,
+      "amplitude_seed": 4974577617755273306,
+      "noise_seed": 3414654811058324835
+    },
+    {
+      "replicate": 434,
+      "position_seed": 2470151809795248265,
+      "label_seed": 3048556189520633164,
+      "angle_seed": 8668345229034657035,
+      "amplitude_seed": 17219363952138266743,
+      "noise_seed": 1626646532772022027
+    },
+    {
+      "replicate": 435,
+      "position_seed": 243744863608464483,
+      "label_seed": 12691844221207385521,
+      "angle_seed": 9915532647762103395,
+      "amplitude_seed": 1730670522115205946,
+      "noise_seed": 16031934327046495308
+    },
+    {
+      "replicate": 436,
+      "position_seed": 2761441156994559712,
+      "label_seed": 8923320415257089660,
+      "angle_seed": 15872505693033573537,
+      "amplitude_seed": 12913536093043379145,
+      "noise_seed": 6889714176030942121
+    },
+    {
+      "replicate": 437,
+      "position_seed": 3577756554117108455,
+      "label_seed": 11722633188771973200,
+      "angle_seed": 430429317729637424,
+      "amplitude_seed": 8658117704109374033,
+      "noise_seed": 12936560776764190636
+    },
+    {
+      "replicate": 438,
+      "position_seed": 2738049595067847584,
+      "label_seed": 7639665373803347806,
+      "angle_seed": 89293763665676525,
+      "amplitude_seed": 423900681788002700,
+      "noise_seed": 7292942634219469581
+    },
+    {
+      "replicate": 439,
+      "position_seed": 7785287162696359329,
+      "label_seed": 15163331817183307893,
+      "angle_seed": 12724160345641878214,
+      "amplitude_seed": 10232888607568809804,
+      "noise_seed": 15376823112395877793
+    },
+    {
+      "replicate": 440,
+      "position_seed": 8265905579840614474,
+      "label_seed": 264240533913892823,
+      "angle_seed": 13675015027474749996,
+      "amplitude_seed": 8387155580452016890,
+      "noise_seed": 13757405021216517183
+    },
+    {
+      "replicate": 441,
+      "position_seed": 15960724505669141155,
+      "label_seed": 7495345400391437153,
+      "angle_seed": 10346331225978265161,
+      "amplitude_seed": 15910950751958287740,
+      "noise_seed": 11938277547190883211
+    },
+    {
+      "replicate": 442,
+      "position_seed": 2041051842306722235,
+      "label_seed": 7472712821514722721,
+      "angle_seed": 7638612373193751396,
+      "amplitude_seed": 9263571901258451912,
+      "noise_seed": 3330051164242255014
+    },
+    {
+      "replicate": 443,
+      "position_seed": 6529509847433357795,
+      "label_seed": 16443820091036492573,
+      "angle_seed": 16562424607653380704,
+      "amplitude_seed": 3519729776243252971,
+      "noise_seed": 331722993161651620
+    },
+    {
+      "replicate": 444,
+      "position_seed": 9564863831755280636,
+      "label_seed": 7731452113551829399,
+      "angle_seed": 14993351419572203325,
+      "amplitude_seed": 7559139030656117007,
+      "noise_seed": 2616203588845822799
+    },
+    {
+      "replicate": 445,
+      "position_seed": 5787203885117605970,
+      "label_seed": 2330253617584749187,
+      "angle_seed": 12317404012160170524,
+      "amplitude_seed": 2543011715917802602,
+      "noise_seed": 12373537111989970454
+    },
+    {
+      "replicate": 446,
+      "position_seed": 13086065077112572148,
+      "label_seed": 13858992790428127272,
+      "angle_seed": 7150091122803563958,
+      "amplitude_seed": 13948524163851336237,
+      "noise_seed": 4582643456423006105
+    },
+    {
+      "replicate": 447,
+      "position_seed": 4487214788879415777,
+      "label_seed": 8873210181501214532,
+      "angle_seed": 7439202844144014900,
+      "amplitude_seed": 7378826754831986838,
+      "noise_seed": 15288056844496323599
+    },
+    {
+      "replicate": 448,
+      "position_seed": 18100497992166180539,
+      "label_seed": 17205906819157887097,
+      "angle_seed": 15777589174766320764,
+      "amplitude_seed": 15396570454328403701,
+      "noise_seed": 4442172324963758667
+    },
+    {
+      "replicate": 449,
+      "position_seed": 14934733241567891342,
+      "label_seed": 11011188689902073782,
+      "angle_seed": 16177299622107259495,
+      "amplitude_seed": 12361188627756378275,
+      "noise_seed": 15589116365500295655
+    },
+    {
+      "replicate": 450,
+      "position_seed": 15126398145952487381,
+      "label_seed": 11382206562355717823,
+      "angle_seed": 12845329825424890502,
+      "amplitude_seed": 2518594816855618874,
+      "noise_seed": 7514341462637398617
+    },
+    {
+      "replicate": 451,
+      "position_seed": 10988728549301384216,
+      "label_seed": 16984473502108613908,
+      "angle_seed": 18259470673098370758,
+      "amplitude_seed": 11943342324920621347,
+      "noise_seed": 9759714355128192164
+    },
+    {
+      "replicate": 452,
+      "position_seed": 1525844957980671432,
+      "label_seed": 15799544345750460224,
+      "angle_seed": 17573272288477228721,
+      "amplitude_seed": 8055734968331862809,
+      "noise_seed": 6289208884809090599
+    },
+    {
+      "replicate": 453,
+      "position_seed": 739755704761117079,
+      "label_seed": 15224563334060747067,
+      "angle_seed": 12744929771976512469,
+      "amplitude_seed": 2984302687728723912,
+      "noise_seed": 11879255410249792390
+    },
+    {
+      "replicate": 454,
+      "position_seed": 17478231947718580113,
+      "label_seed": 1734164329095122303,
+      "angle_seed": 9360535067095561125,
+      "amplitude_seed": 5515149755816546414,
+      "noise_seed": 11356352766746972750
+    },
+    {
+      "replicate": 455,
+      "position_seed": 786290988651675176,
+      "label_seed": 10746147492398470663,
+      "angle_seed": 15798048221713152883,
+      "amplitude_seed": 2646411994125745947,
+      "noise_seed": 10340288337723643677
+    },
+    {
+      "replicate": 456,
+      "position_seed": 13131513188805439420,
+      "label_seed": 3881613284901153827,
+      "angle_seed": 10224872865703700744,
+      "amplitude_seed": 11271098344779835860,
+      "noise_seed": 818448662953711782
+    },
+    {
+      "replicate": 457,
+      "position_seed": 14470585321295635990,
+      "label_seed": 10834424865008984611,
+      "angle_seed": 7339269935069619812,
+      "amplitude_seed": 13257929029939079861,
+      "noise_seed": 3714603274650888416
+    },
+    {
+      "replicate": 458,
+      "position_seed": 9557163076627218528,
+      "label_seed": 1461111159835811261,
+      "angle_seed": 11917300442752784557,
+      "amplitude_seed": 8799338127122113695,
+      "noise_seed": 13574467073003121750
+    },
+    {
+      "replicate": 459,
+      "position_seed": 3635250287963509664,
+      "label_seed": 1121233792550280854,
+      "angle_seed": 5641384405634625947,
+      "amplitude_seed": 8361273994349801686,
+      "noise_seed": 4093001660021150978
+    },
+    {
+      "replicate": 460,
+      "position_seed": 15070875159922299365,
+      "label_seed": 15119593675516500453,
+      "angle_seed": 4876107749931923525,
+      "amplitude_seed": 7184803689228135009,
+      "noise_seed": 15587822037304621379
+    },
+    {
+      "replicate": 461,
+      "position_seed": 15117906466711888062,
+      "label_seed": 7664989491493528131,
+      "angle_seed": 17148433762508639016,
+      "amplitude_seed": 13874120971395668127,
+      "noise_seed": 3567742866111124240
+    },
+    {
+      "replicate": 462,
+      "position_seed": 1637079126455461321,
+      "label_seed": 3446430456415541746,
+      "angle_seed": 18225004495298867382,
+      "amplitude_seed": 4976688555520735942,
+      "noise_seed": 7446862229308549854
+    },
+    {
+      "replicate": 463,
+      "position_seed": 16283097183500670472,
+      "label_seed": 12420395271960043777,
+      "angle_seed": 5503578557606848695,
+      "amplitude_seed": 2587789214383941119,
+      "noise_seed": 15325321728733337760
+    },
+    {
+      "replicate": 464,
+      "position_seed": 6037471480969642959,
+      "label_seed": 13563487329390369913,
+      "angle_seed": 3874105286293324109,
+      "amplitude_seed": 17434539540582709213,
+      "noise_seed": 12769283097012680726
+    },
+    {
+      "replicate": 465,
+      "position_seed": 4402599640759339690,
+      "label_seed": 15312540386493787740,
+      "angle_seed": 8666255741920951861,
+      "amplitude_seed": 14552035420420607831,
+      "noise_seed": 8093382448333714289
+    },
+    {
+      "replicate": 466,
+      "position_seed": 17365950662968613200,
+      "label_seed": 13021491862689363458,
+      "angle_seed": 6375545506606700779,
+      "amplitude_seed": 1510232813283538697,
+      "noise_seed": 4875793818230972774
+    },
+    {
+      "replicate": 467,
+      "position_seed": 8846236098003349374,
+      "label_seed": 11651925023192587694,
+      "angle_seed": 5378864769690893522,
+      "amplitude_seed": 921267165198432780,
+      "noise_seed": 678040579207307686
+    },
+    {
+      "replicate": 468,
+      "position_seed": 16108828882700660513,
+      "label_seed": 9728065062427123008,
+      "angle_seed": 14479351126941058137,
+      "amplitude_seed": 12729833808748030519,
+      "noise_seed": 18364900870149947033
+    },
+    {
+      "replicate": 469,
+      "position_seed": 10992108572853280477,
+      "label_seed": 7890314013285595217,
+      "angle_seed": 4551720504902360129,
+      "amplitude_seed": 5889442379338963396,
+      "noise_seed": 12918910747956353658
+    },
+    {
+      "replicate": 470,
+      "position_seed": 10757521557398427834,
+      "label_seed": 11445654232853912823,
+      "angle_seed": 13412381758059993798,
+      "amplitude_seed": 14419874401776929314,
+      "noise_seed": 7299525410007398483
+    },
+    {
+      "replicate": 471,
+      "position_seed": 13368132716568287829,
+      "label_seed": 14905644322029117138,
+      "angle_seed": 4510226966542626429,
+      "amplitude_seed": 3676374296238383069,
+      "noise_seed": 16911286006011006394
+    },
+    {
+      "replicate": 472,
+      "position_seed": 2101246586652082084,
+      "label_seed": 7751142214863336238,
+      "angle_seed": 9577780979717174381,
+      "amplitude_seed": 18384637758658394682,
+      "noise_seed": 11499160358729296398
+    },
+    {
+      "replicate": 473,
+      "position_seed": 3420165463507790098,
+      "label_seed": 6505267651523862332,
+      "angle_seed": 18365107855422737178,
+      "amplitude_seed": 1343403748332838414,
+      "noise_seed": 11394712522304781238
+    },
+    {
+      "replicate": 474,
+      "position_seed": 7271896449976526687,
+      "label_seed": 7068164907950826341,
+      "angle_seed": 11400422698378884398,
+      "amplitude_seed": 14346046322913873578,
+      "noise_seed": 9437205842606055407
+    },
+    {
+      "replicate": 475,
+      "position_seed": 12888486019665647145,
+      "label_seed": 5871455870752020395,
+      "angle_seed": 6249124651889618794,
+      "amplitude_seed": 7923268508392832329,
+      "noise_seed": 3886637979631997438
+    },
+    {
+      "replicate": 476,
+      "position_seed": 938208736497169944,
+      "label_seed": 11420477276317271082,
+      "angle_seed": 17424014151826005382,
+      "amplitude_seed": 14800192357721662485,
+      "noise_seed": 4637671712390938003
+    },
+    {
+      "replicate": 477,
+      "position_seed": 4097431833199955719,
+      "label_seed": 1557857023440411220,
+      "angle_seed": 6411308324924262621,
+      "amplitude_seed": 5075382482760405164,
+      "noise_seed": 3864143192863129284
+    },
+    {
+      "replicate": 478,
+      "position_seed": 17451470233480715720,
+      "label_seed": 4775413202117743013,
+      "angle_seed": 9721680311458222536,
+      "amplitude_seed": 6912944501587290516,
+      "noise_seed": 11191167121230195644
+    },
+    {
+      "replicate": 479,
+      "position_seed": 9915201790638322658,
+      "label_seed": 17835241351090638021,
+      "angle_seed": 12539960387883248069,
+      "amplitude_seed": 11650957999170938244,
+      "noise_seed": 1720598066191776578
+    },
+    {
+      "replicate": 480,
+      "position_seed": 11374885455186316895,
+      "label_seed": 14963022518127625605,
+      "angle_seed": 12649609743561427735,
+      "amplitude_seed": 8163228405454053393,
+      "noise_seed": 3613999968154244566
+    },
+    {
+      "replicate": 481,
+      "position_seed": 17504446288389612783,
+      "label_seed": 4034352500768312526,
+      "angle_seed": 14173577040071105382,
+      "amplitude_seed": 5580310986362256787,
+      "noise_seed": 11091890147955494162
+    },
+    {
+      "replicate": 482,
+      "position_seed": 6453141206455064121,
+      "label_seed": 6977216763521616856,
+      "angle_seed": 9242707150746086986,
+      "amplitude_seed": 11354479611253121827,
+      "noise_seed": 5321565631712083096
+    },
+    {
+      "replicate": 483,
+      "position_seed": 5513680342616975581,
+      "label_seed": 3460636974222932130,
+      "angle_seed": 8927471253973300283,
+      "amplitude_seed": 1797620955466370301,
+      "noise_seed": 11343626845448191001
+    },
+    {
+      "replicate": 484,
+      "position_seed": 7153111907244072667,
+      "label_seed": 10070792062773865834,
+      "angle_seed": 8356897448575933510,
+      "amplitude_seed": 3392855883452856826,
+      "noise_seed": 6976381298515003056
+    },
+    {
+      "replicate": 485,
+      "position_seed": 9071272999793443089,
+      "label_seed": 2562921312126189676,
+      "angle_seed": 8038784399848476280,
+      "amplitude_seed": 185008881393680915,
+      "noise_seed": 12274700285239238711
+    },
+    {
+      "replicate": 486,
+      "position_seed": 4919796514318230493,
+      "label_seed": 13573543952991161491,
+      "angle_seed": 8645973713713092111,
+      "amplitude_seed": 15357106124942485264,
+      "noise_seed": 3453159217933759167
+    },
+    {
+      "replicate": 487,
+      "position_seed": 13164195654412604921,
+      "label_seed": 17033230531861348969,
+      "angle_seed": 9646795803337474037,
+      "amplitude_seed": 13279318363516285842,
+      "noise_seed": 5427038346038147966
+    },
+    {
+      "replicate": 488,
+      "position_seed": 2278241882857161499,
+      "label_seed": 17777930832415302136,
+      "angle_seed": 7025575359031992336,
+      "amplitude_seed": 7650506081561777999,
+      "noise_seed": 4003453662466654921
+    },
+    {
+      "replicate": 489,
+      "position_seed": 460062527987221596,
+      "label_seed": 16936673089655085708,
+      "angle_seed": 9110614674261775531,
+      "amplitude_seed": 16271884424782186616,
+      "noise_seed": 17875486581756502906
+    },
+    {
+      "replicate": 490,
+      "position_seed": 15196165442610880849,
+      "label_seed": 12494168532226694877,
+      "angle_seed": 6412174942821567335,
+      "amplitude_seed": 5835129070939436246,
+      "noise_seed": 5542015049327102237
+    },
+    {
+      "replicate": 491,
+      "position_seed": 14093474406146806484,
+      "label_seed": 1455717205159024592,
+      "angle_seed": 613043658891109764,
+      "amplitude_seed": 5451357997504117037,
+      "noise_seed": 17953316523394347429
+    },
+    {
+      "replicate": 492,
+      "position_seed": 9706324431209248072,
+      "label_seed": 17336828018806606707,
+      "angle_seed": 16263434569532949752,
+      "amplitude_seed": 6451016512360707754,
+      "noise_seed": 12425339443279128826
+    },
+    {
+      "replicate": 493,
+      "position_seed": 6061844287819399560,
+      "label_seed": 16187692628051533142,
+      "angle_seed": 5008352261415490280,
+      "amplitude_seed": 1643776214464151497,
+      "noise_seed": 13940957435462411768
+    },
+    {
+      "replicate": 494,
+      "position_seed": 9101212987940548054,
+      "label_seed": 8924824265554285636,
+      "angle_seed": 5981612813336398818,
+      "amplitude_seed": 3055292889124522696,
+      "noise_seed": 10811144171360969953
+    },
+    {
+      "replicate": 495,
+      "position_seed": 5227638404162796339,
+      "label_seed": 2092377966332757191,
+      "angle_seed": 14029811664401256968,
+      "amplitude_seed": 12581116990134398934,
+      "noise_seed": 16618068434355216435
+    },
+    {
+      "replicate": 496,
+      "position_seed": 16026167628845759425,
+      "label_seed": 5445257250603237575,
+      "angle_seed": 3156994366939171042,
+      "amplitude_seed": 2223562044818890612,
+      "noise_seed": 18191630925445418510
+    },
+    {
+      "replicate": 497,
+      "position_seed": 10291954812971268590,
+      "label_seed": 13713277071989691110,
+      "angle_seed": 1996401534431312589,
+      "amplitude_seed": 5401742678247961011,
+      "noise_seed": 3504463024504515932
+    },
+    {
+      "replicate": 498,
+      "position_seed": 6904841456864983356,
+      "label_seed": 3981932845821080497,
+      "angle_seed": 17036349170742610062,
+      "amplitude_seed": 1661670382532964890,
+      "noise_seed": 653473361040641009
+    },
+    {
+      "replicate": 499,
+      "position_seed": 8797276685989609590,
+      "label_seed": 15572887398313204941,
+      "angle_seed": 9836631239681211234,
+      "amplitude_seed": 14568138759547052263,
+      "noise_seed": 13904760482168379927
+    }
+  ]
+}
